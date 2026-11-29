@@ -3,7 +3,7 @@
     "adId": 209852970,
     "link": "https://travel.kufar.by/hotel/209852970",
     "title": "Сдам квартиру - студию",
-    "pricePerNightByn": 170,
+    "pricePerNightByn": 90,
     "address": "Виктора Саяпина ул, 8, Гродно, Гродненская область",
     "rooms": 1,
     "area": 9,
@@ -33,7 +33,7 @@
       "https://rms.kufar.by/v1/gallery/adim1/d2489f23-b859-4baa-b083-5679bea6c9ab.jpg"
     ],
     "firstSeenAt": "2026-05-19T10:41:03.297Z",
-    "lastSeenAt": "2026-11-28T12:30:13.196Z"
+    "lastSeenAt": "2026-11-29T12:41:43.357Z"
   },
   {
     "adId": 1061321943,
@@ -78,7 +78,7 @@
     "adId": 1065503834,
     "link": "https://travel.kufar.by/hotel/1065503834",
     "title": "2-х комнатная квартира на сутки в Гродно",
-    "pricePerNightByn": 124,
+    "pricePerNightByn": 95,
     "address": "Виктора Саяпина ул, 2А, Гродно, Гродненская область",
     "rooms": 2,
     "area": 9,
@@ -101,7 +101,7 @@
       "https://rms.kufar.by/v1/gallery/adim1/a1a41e8b-3a3d-4ebc-8465-3a468db2e39c.jpg"
     ],
     "firstSeenAt": "2026-05-19T10:41:03.297Z",
-    "lastSeenAt": "2026-11-28T12:30:13.196Z"
+    "lastSeenAt": "2026-11-29T12:41:43.357Z"
   },
   {
     "adId": 1048788437,
@@ -221,8 +221,10 @@
     "isSuperhost": false,
     "rating": 1,
     "ratingScoresCount": 16,
-    "listTime": "2026-11-25T13:05:42Z",
+    "listTime": "2026-11-27T17:32:23Z",
     "images": [
+      "https://rms.kufar.by/v1/gallery/adim1/3f6051ce-49f7-4f40-bea7-467cbb314614.jpg",
+      "https://rms.kufar.by/v1/gallery/adim1/9fd2b1f4-1285-4314-8cf0-2b0088d02108.jpg",
       "https://rms.kufar.by/v1/gallery/adim1/bc0930c8-f85a-482a-82e6-8d794aa393b4.jpg",
       "https://rms.kufar.by/v1/gallery/adim1/e7350488-cae6-4d0d-9fd8-6c4f3adb08be.jpg",
       "https://rms.kufar.by/v1/gallery/adim1/1526cef4-b539-47d4-b698-af84312f9ebd.jpg",
@@ -251,7 +253,7 @@
       "https://rms.kufar.by/v1/gallery/adim1/94546795-6240-4c5b-818e-7bf6de094cc5.jpg"
     ],
     "firstSeenAt": "2026-07-01T10:55:41.090Z",
-    "lastSeenAt": "2026-11-26T13:16:36.197Z"
+    "lastSeenAt": "2026-11-29T12:41:43.357Z"
   },
   {
     "adId": 1081490589,
