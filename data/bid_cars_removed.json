@@ -1342,5 +1342,42 @@
     "seller": "Progressive Casualty Insurance",
     "removedAt": "2026-11-29T12:36:56.656Z",
     "removalNotifiedAt": "2026-11-29T12:36:56.656Z"
+  },
+  {
+    "link": "https://bid.cars/ru/lot/0-46364145/2026-Volkswagen-Atlas-1V2AC2CA4TC229035",
+    "title": "2026 Volkswagen Atlas, Cross Sport S...",
+    "vin": "1V2AC2CA4TC229035",
+    "lot": "0-46364145",
+    "odometer": "3k мили (4k km)",
+    "damage": "Столкноевение | Правая сторона",
+    "location": "Charlotte (NC)",
+    "currentBid": "$6,300",
+    "engine": "4 cyl. 269HP",
+    "keys": "Salvage (North Carolina)",
+    "condition": "На ходу",
+    "auctionDate": "пн 30 нояб., 15:30 GMT+1",
+    "auctionSource": "IAAI",
+    "seller": "State Farm Group Insurance",
+    "removedAt": "2026-11-30T14:28:12.362Z",
+    "removalNotifiedAt": "2026-11-30T14:28:12.362Z"
+  },
+  {
+    "link": "https://bid.cars/ru/lot/0-46278447/2026-Volkswagen-Atlas-1V2KN2CA7TC516237",
+    "title": "2026 Volkswagen Atlas, Se With Techn...",
+    "vin": "1V2KN2CA7TC516237",
+    "lot": "0-46278447",
+    "odometer": "12k мили (19k km)",
+    "damage": "Столкноевение | Левая сторона",
+    "location": "Chicago-South (IL)",
+    "currentBid": "$25",
+    "buyNow": "$15,175",
+    "engine": "4 cyl. 269HP",
+    "keys": "Salvage (Illinois)",
+    "condition": "На ходу",
+    "auctionDate": "вт 1 дек., 16:30 GMT+1",
+    "auctionSource": "IAAI",
+    "seller": "Erie Insurance Group",
+    "removedAt": "2026-11-30T14:28:12.362Z",
+    "removalNotifiedAt": "2026-11-30T14:28:12.362Z"
   }
 ]
