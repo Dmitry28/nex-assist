@@ -1,5 +1,5 @@
 import type { ConfigService } from '@nestjs/config';
-import { ScrapeDoProvider } from '../scrape-do.provider';
+import { ScrapeDoProvider, ScrapeDoSpareProvider } from '../scrape-do.provider';
 import { ScrapingQuotaError } from '../scraping.types';
 
 const providerWithKey = (key: string | undefined): ScrapeDoProvider => {
@@ -42,6 +42,20 @@ describe('ScrapeDoProvider', () => {
     global.fetch = originalFetch;
     if (originalEnv === undefined) delete process.env.SCRAPE_DO_API_KEY;
     else process.env.SCRAPE_DO_API_KEY = originalEnv;
+  });
+
+  it('reads the spare account from its own key, under its own name', async () => {
+    const config = {
+      get: (key: string) => (key === 'SCRAPE_DO_API_KEY_2' ? 'spare' : undefined),
+    } as unknown as ConfigService;
+    const spare = new ScrapeDoSpareProvider(config);
+    const { seen } = ok();
+
+    await spare.scrape('https://bamper.by/x', {});
+
+    expect(spare.name).toBe('scrapedo2');
+    expect(new URL(seen()).searchParams.get('token')).toBe('spare');
+    expect(new ScrapeDoProvider(config).isConfigured()).toBe(false);
   });
 
   it('reports itself unconfigured without a key, so the chain skips it', () => {
