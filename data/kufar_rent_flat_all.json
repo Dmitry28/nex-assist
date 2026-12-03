@@ -3,7 +3,7 @@
     "adId": 209852970,
     "link": "https://travel.kufar.by/hotel/209852970",
     "title": "Сдам квартиру - студию",
-    "pricePerNightByn": 80,
+    "pricePerNightByn": 110,
     "address": "Виктора Саяпина ул, 8, Гродно, Гродненская область",
     "rooms": 1,
     "area": 9,
@@ -33,7 +33,7 @@
       "https://rms.kufar.by/v1/gallery/adim1/d2489f23-b859-4baa-b083-5679bea6c9ab.jpg"
     ],
     "firstSeenAt": "2026-05-19T10:41:03.297Z",
-    "lastSeenAt": "2026-11-30T14:33:32.696Z"
+    "lastSeenAt": "2026-12-03T03:14:38.984Z"
   },
   {
     "adId": 1061321943,
@@ -101,7 +101,7 @@
       "https://rms.kufar.by/v1/gallery/adim1/a1a41e8b-3a3d-4ebc-8465-3a468db2e39c.jpg"
     ],
     "firstSeenAt": "2026-05-19T10:41:03.297Z",
-    "lastSeenAt": "2026-12-01T22:08:48.328Z"
+    "lastSeenAt": "2026-12-03T03:14:38.984Z"
   },
   {
     "adId": 1048788437,
@@ -253,7 +253,7 @@
       "https://rms.kufar.by/v1/gallery/adim1/94546795-6240-4c5b-818e-7bf6de094cc5.jpg"
     ],
     "firstSeenAt": "2026-07-01T10:55:41.090Z",
-    "lastSeenAt": "2026-12-01T22:08:48.328Z"
+    "lastSeenAt": "2026-12-03T03:14:38.984Z"
   },
   {
     "adId": 1081490589,
@@ -268,8 +268,8 @@
     "isHotel": false,
     "isSuperhost": false,
     "rating": 1,
-    "ratingScoresCount": 14,
-    "listTime": "2026-11-21T08:21:25Z",
+    "ratingScoresCount": 15,
+    "listTime": "2026-11-28T08:21:24Z",
     "images": [
       "https://rms.kufar.by/v1/gallery/adim1/fb327df9-a707-4f87-a6a5-9dbe6802b392.jpg",
       "https://rms.kufar.by/v1/gallery/adim1/3f6770c7-714c-4e79-a145-313684ac4cfe.jpg",
@@ -295,6 +295,6 @@
       "https://rms.kufar.by/v1/gallery/adim1/b420b192-b011-4f4d-9761-30137e7698b1.jpg"
     ],
     "firstSeenAt": "2026-10-05T10:56:58.768Z",
-    "lastSeenAt": "2026-11-26T13:16:36.197Z"
+    "lastSeenAt": "2026-12-03T03:14:38.984Z"
   }
 ]
