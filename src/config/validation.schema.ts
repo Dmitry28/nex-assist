@@ -119,10 +119,7 @@ export const validationSchema = Joi.object({
   MOSTY_JOBS_SCRAPE_CRON: Joi.string().default(MOSTY_JOBS_DEFAULTS.SCRAPE_CRON),
   TELEGRAM_MOSTY_JOBS_CHAT_ID: Joi.string().optional(),
 
-  // bamper.by module — VW Atlas Cross Sport rear bumper (Cloudflare, driven via Puppeteer)
-  BAMPER_REAR_BUMPER_URL: Joi.string().uri().default(BAMPER_DEFAULTS.REAR_BUMPER_URL),
-  BAMPER_TAILGATE_URL: Joi.string().uri().default(BAMPER_DEFAULTS.TAILGATE_URL),
-  BAMPER_WINDSHIELD_URL: Joi.string().uri().default(BAMPER_DEFAULTS.WINDSHIELD_URL),
+  // bamper.by module — VW Atlas / Atlas Cross Sport parts (Cloudflare, driven via Puppeteer)
   BAMPER_REAR_LEFT_DOOR_MOLDING_URL: Joi.string()
     .uri()
     .default(BAMPER_DEFAULTS.REAR_LEFT_DOOR_MOLDING_URL),
@@ -131,9 +128,18 @@ export const validationSchema = Joi.object({
   BAMPER_ATLAS_HEADLIGHT_LEFT_URL: Joi.string()
     .uri()
     .default(BAMPER_DEFAULTS.ATLAS_HEADLIGHT_LEFT_URL),
-  BAMPER_ATLAS_RADIATOR_SUPPORT_URL: Joi.string()
+  BAMPER_ATLAS_PANORAMIC_ROOF_GLASS_URL: Joi.string()
     .uri()
-    .default(BAMPER_DEFAULTS.ATLAS_RADIATOR_SUPPORT_URL),
+    .default(BAMPER_DEFAULTS.ATLAS_PANORAMIC_ROOF_GLASS_URL),
+  BAMPER_ATLAS_STEERING_AIRBAG_URL: Joi.string()
+    .uri()
+    .default(BAMPER_DEFAULTS.ATLAS_STEERING_AIRBAG_URL),
+  BAMPER_ATLAS_FRONT_BUMPER_BRACKET_URL: Joi.string()
+    .uri()
+    .default(BAMPER_DEFAULTS.ATLAS_FRONT_BUMPER_BRACKET_URL),
+  BAMPER_ATLAS_RADIATOR_DEFLECTOR_URL: Joi.string()
+    .uri()
+    .default(BAMPER_DEFAULTS.ATLAS_RADIATOR_DEFLECTOR_URL),
   BAMPER_SCRAPE_CRON: Joi.string().default(BAMPER_DEFAULTS.SCRAPE_CRON),
   TELEGRAM_ATLAS_PARTS_CHAT_ID: Joi.string().optional(),
 
