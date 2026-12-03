@@ -83,7 +83,7 @@ function parseModule(): Module {
   )
     return arg;
   console.error(
-    `Unknown module: "${arg}". Valid options: land, bid-cars, kufar, kufar-rent-flat, kufar-rent-long, realt, av-by, bamper, idriver, razborf, pogorany, ghb, mosty-jobs`,
+    `Unknown module: "${arg}". Valid options: land, bid-cars, kufar, kufar-rent-flat, kufar-rent-long, realt, av-by, bamper, idriver, razborf, pogorany, ghb, mosty-jobs, townhouses`,
   );
   process.exit(1);
 }
