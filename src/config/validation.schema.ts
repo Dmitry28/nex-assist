@@ -57,6 +57,7 @@ export const validationSchema = Joi.object({
   SCRAPINGANT_API_KEY: Joi.string().optional().allow(''),
   ZENROWS_API_KEY: Joi.string().optional().allow(''),
   SCRAPE_DO_API_KEY: Joi.string().optional().allow(''),
+  SCRAPE_DO_API_KEY_2: Joi.string().optional().allow(''),
   SCRAPEOPS_API_KEY: Joi.string().optional().allow(''),
   AV_BY_ATLAS_URL: Joi.string().uri().default(AV_BY_DEFAULTS.ATLAS_URL),
   AV_BY_ATLAS_CROSS_SPORT_URL: Joi.string().uri().default(AV_BY_DEFAULTS.ATLAS_CROSS_SPORT_URL),
