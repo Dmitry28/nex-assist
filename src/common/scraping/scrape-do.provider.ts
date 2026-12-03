@@ -32,7 +32,9 @@ const REMAINING_HEADER = 'scrape.do-remaining-credits';
  */
 @Injectable()
 export class ScrapeDoProvider implements ScrapingProvider {
-  readonly name = 'scrapedo';
+  readonly name: string = 'scrapedo';
+  /** Env var holding this instance's token — the spare account overrides it. */
+  protected readonly keyEnv: string = 'SCRAPE_DO_API_KEY';
   private readonly logger = new Logger(ScrapeDoProvider.name);
 
   constructor(private readonly config: ConfigService) {}
@@ -42,11 +44,11 @@ export class ScrapeDoProvider implements ScrapingProvider {
   }
 
   private get apiKey(): string {
-    return this.config.get<string>('SCRAPE_DO_API_KEY') ?? process.env.SCRAPE_DO_API_KEY ?? '';
+    return this.config.get<string>(this.keyEnv) ?? process.env[this.keyEnv] ?? '';
   }
 
   async scrape(url: string, opts: ScrapeOptions): Promise<ScrapeResult> {
-    if (!this.apiKey) throw new Error('SCRAPE_DO_API_KEY is not configured');
+    if (!this.apiKey) throw new Error(`${this.keyEnv} is not configured`);
 
     const params = new URLSearchParams({ token: this.apiKey, url });
     // `super` is the residential/mobile tier — the anti-bot bypass, and the only thing that gets
@@ -108,4 +110,15 @@ export class ScrapeDoProvider implements ScrapingProvider {
       clearTimeout(timer);
     }
   }
+}
+
+/**
+ * A second Scrape.do account. The chain stops asking a provider for the rest of the run once its
+ * allowance is spent, and it tracks that by name — so a second token has to be its own link,
+ * placed right after the first, to take over when the first account's month runs out.
+ */
+@Injectable()
+export class ScrapeDoSpareProvider extends ScrapeDoProvider {
+  override readonly name = 'scrapedo2';
+  protected override readonly keyEnv = 'SCRAPE_DO_API_KEY_2';
 }
