@@ -25,24 +25,6 @@ export default registerAs('bamper', () => ({
   feeds: [
     // Car 1 — Atlas Cross Sport
     {
-      key: 'rear-bumper',
-      car: 'Atlas Cross Sport',
-      label: 'Задний бампер',
-      url: process.env.BAMPER_REAR_BUMPER_URL ?? BAMPER_DEFAULTS.REAR_BUMPER_URL,
-    },
-    {
-      key: 'tailgate',
-      car: 'Atlas Cross Sport',
-      label: 'Крышка багажника',
-      url: process.env.BAMPER_TAILGATE_URL ?? BAMPER_DEFAULTS.TAILGATE_URL,
-    },
-    {
-      key: 'windshield',
-      car: 'Atlas Cross Sport',
-      label: 'Лобовое стекло',
-      url: process.env.BAMPER_WINDSHIELD_URL ?? BAMPER_DEFAULTS.WINDSHIELD_URL,
-    },
-    {
       key: 'rear-left-door-molding',
       car: 'Atlas Cross Sport',
       label: 'Молдинг двери задней левой',
@@ -67,13 +49,6 @@ export default registerAs('bamper', () => ({
       car: 'Atlas',
       label: 'Фара левая',
       url: process.env.BAMPER_ATLAS_HEADLIGHT_LEFT_URL ?? BAMPER_DEFAULTS.ATLAS_HEADLIGHT_LEFT_URL,
-    },
-    {
-      key: 'atlas-radiator-support',
-      car: 'Atlas',
-      label: 'Телевизор (панель радиатора)',
-      url:
-        process.env.BAMPER_ATLAS_RADIATOR_SUPPORT_URL ?? BAMPER_DEFAULTS.ATLAS_RADIATOR_SUPPORT_URL,
     },
     {
       key: 'atlas-panoramic-roof-glass',
