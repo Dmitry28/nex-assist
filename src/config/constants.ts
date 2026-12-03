@@ -183,25 +183,16 @@ export const BAMPER_DEFAULTS = {
    * surfaces the newest listings first. The whole site sits behind Cloudflare, so the
    * parser drives it with Puppeteer (see BidCars for the same approach).
    */
-  // Car 1 — Atlas Cross Sport: rear bumper + tailgate + rear-left door molding (rear-end
-  // damage) and windshield.
-  REAR_BUMPER_URL:
-    'https://bamper.by/zchbu/zapchast_bamper-zadniy/marka_volkswagen/model_atlascrosssport/god_2023-2026/?sort=DATE-DESC',
-  TAILGATE_URL:
-    'https://bamper.by/zchbu/zapchast_kryshka-bagazhnika-dver-3-5/marka_volkswagen/model_atlascrosssport/god_2023-2026/?sort=DATE-DESC',
-  WINDSHIELD_URL:
-    'https://bamper.by/zchbu/zapchast_steklo-lobovoe/marka_volkswagen/model_atlascrosssport/god_2023-2026/?sort=DATE-DESC',
+  // Car 1 — Atlas Cross Sport: rear-left door molding.
   REAR_LEFT_DOOR_MOLDING_URL:
     'https://bamper.by/zchbu/zapchast_molding-dveri-zadney-levoy/marka_volkswagen/model_atlascrosssport/god_2023-2026/?sort=DATE-DESC',
-  // Car 2 — Atlas (front-end damage): front bumper, hood, left headlight, radiator support.
+  // Car 2 — Atlas (front-end damage): front bumper, hood, left headlight.
   ATLAS_FRONT_BUMPER_URL:
     'https://bamper.by/zchbu/zapchast_bamper-peredniy/marka_volkswagen/model_atlas/god_2023-2026/?sort=DATE-DESC',
   ATLAS_HOOD_URL:
     'https://bamper.by/zchbu/zapchast_kapot/marka_volkswagen/model_atlas/god_2023-2026/?sort=DATE-DESC',
   ATLAS_HEADLIGHT_LEFT_URL:
     'https://bamper.by/zchbu/zapchast_fara-levaya/marka_volkswagen/model_atlas/god_2023-2026/?sort=DATE-DESC',
-  ATLAS_RADIATOR_SUPPORT_URL:
-    'https://bamper.by/zchbu/zapchast_perednyaya-panel-krepleniya-oblitsovki-televizor/marka_volkswagen/model_atlas/god_2023-2026/?sort=DATE-DESC',
   ATLAS_PANORAMIC_ROOF_GLASS_URL:
     'https://bamper.by/zchbu/zapchast_steklo-panoramnoy-kryshi/marka_volkswagen/model_atlas/god_2023-2026/?sort=DATE-DESC',
   ATLAS_STEERING_AIRBAG_URL:
