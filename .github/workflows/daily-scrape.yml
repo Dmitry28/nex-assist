@@ -11,6 +11,26 @@ on:
     - cron: '40 3 * * *'
   workflow_dispatch:
     inputs:
+      module:
+        description: 'Run only this module (default: all)'
+        type: choice
+        default: all
+        options:
+          - all
+          - land
+          - bid-cars
+          - kufar
+          - kufar-rent-flat
+          - kufar-rent-long
+          - realt
+          - av-by
+          - bamper
+          - idriver
+          - razborf
+          - pogorany
+          - ghb
+          - mosty-jobs
+          - townhouses
       send_all_mosty_jobs:
         description: 'One-off: send ALL snapshot vacancies to the mosty-jobs chat instead of scraping'
         type: boolean
@@ -101,7 +121,9 @@ jobs:
           SCRAPE_DO_API_KEY: ${{ secrets.SCRAPE_DO_API_KEY }}
           SCRAPEOPS_API_KEY: ${{ secrets.SCRAPEOPS_API_KEY }}
           PUPPETEER_EXECUTABLE_PATH: ${{ env.PUPPETEER_EXECUTABLE_PATH }}
-        run: npm run scrape
+          # Empty on the schedule, which makes scrape.ts run every module.
+          MODULE: ${{ inputs.module }}
+        run: npm run scrape -- "$MODULE"
 
       - name: Commit updated snapshots via PR
         env:
