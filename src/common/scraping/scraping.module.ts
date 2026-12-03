@@ -1,5 +1,5 @@
 import { Module } from '@nestjs/common';
-import { ScrapeDoProvider } from './scrape-do.provider';
+import { ScrapeDoProvider, ScrapeDoSpareProvider } from './scrape-do.provider';
 import { ScrapeOpsProvider } from './scrapeops.provider';
 import { ScraperApiProvider } from './scraper-api.provider';
 import { ScrapingAntProvider } from './scrapingant.provider';
@@ -65,6 +65,7 @@ import { SCRAPING_PROVIDERS, type ScrapingProvider } from './scraping.types';
     ScraperApiProvider,
     ZenRowsProvider,
     ScrapeDoProvider,
+    ScrapeDoSpareProvider,
     ScrapingAntProvider,
     ScrapeOpsProvider,
     {
@@ -74,14 +75,24 @@ import { SCRAPING_PROVIDERS, type ScrapingProvider } from './scraping.types';
         scraperapi: ScraperApiProvider,
         zenrows: ZenRowsProvider,
         scrapedo: ScrapeDoProvider,
+        scrapedoSpare: ScrapeDoSpareProvider,
         scrapingant: ScrapingAntProvider,
         scrapeops: ScrapeOpsProvider,
         scrapfly: ScrapflyProvider,
-      ): ScrapingProvider[] => [scraperapi, zenrows, scrapedo, scrapingant, scrapeops, scrapfly],
+      ): ScrapingProvider[] => [
+        scraperapi,
+        zenrows,
+        scrapedo,
+        scrapedoSpare,
+        scrapingant,
+        scrapeops,
+        scrapfly,
+      ],
       inject: [
         ScraperApiProvider,
         ZenRowsProvider,
         ScrapeDoProvider,
+        ScrapeDoSpareProvider,
         ScrapingAntProvider,
         ScrapeOpsProvider,
         ScrapflyProvider,
