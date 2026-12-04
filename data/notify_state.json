@@ -8,12 +8,12 @@
   {
     "module": "bid-cars",
     "trackedSince": "2026-09-05T11:02:13.356Z",
-    "lastChangeAt": "2026-12-03T13:19:05.911Z"
+    "lastChangeAt": "2026-12-04T04:51:53.251Z"
   },
   {
     "module": "kufar",
     "trackedSince": "2026-09-05T11:04:21.332Z",
-    "lastChangeAt": "2026-12-03T13:22:21.984Z"
+    "lastChangeAt": "2026-12-04T04:56:05.864Z"
   },
   {
     "module": "kufar-rent-flat",
@@ -24,13 +24,13 @@
   {
     "module": "kufar-rent-long",
     "trackedSince": "2026-09-05T11:06:38.927Z",
-    "lastChangeAt": "2026-11-26T13:16:38.883Z",
+    "lastChangeAt": "2026-12-04T04:57:07.030Z",
     "lastQuietReportAt": "2026-11-22T12:07:29.012Z"
   },
   {
     "module": "realt",
     "trackedSince": "2026-09-05T11:07:23.309Z",
-    "lastChangeAt": "2026-12-03T10:24:56.346Z"
+    "lastChangeAt": "2026-12-04T04:57:58.285Z"
   },
   {
     "module": "av-by",
@@ -51,7 +51,7 @@
   {
     "module": "townhouses",
     "trackedSince": "2026-09-05T11:11:14.262Z",
-    "lastChangeAt": "2026-12-03T13:33:17.168Z"
+    "lastChangeAt": "2026-12-04T05:05:43.311Z"
   },
   {
     "module": "ghb",
@@ -62,7 +62,7 @@
   {
     "module": "mosty-jobs",
     "trackedSince": "2026-09-05T11:11:38.821Z",
-    "lastChangeAt": "2026-12-03T13:33:58.966Z"
+    "lastChangeAt": "2026-12-04T05:06:29.164Z"
   },
   {
     "module": "idriver",
