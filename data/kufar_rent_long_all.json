@@ -28,7 +28,7 @@
     "link": "https://re.kufar.by/vi/1063816828",
     "title": "Квартира полностью со всем необходимым для проживания",
     "priceByn": 1250,
-    "priceUsd": 413,
+    "priceUsd": 412,
     "address": "Виктора Саяпина ул, 4Б, Гродно, Гродненская область",
     "rooms": 3,
     "area": 64,
@@ -44,7 +44,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fe3aaa67-820b-4056-a5c1-3f46eb49bd38.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:43:12.972Z",
-    "lastSeenAt": "2026-12-03T13:22:30.377Z"
+    "lastSeenAt": "2026-12-04T04:57:10.529Z"
   },
   {
     "adId": 1080055437,
@@ -250,7 +250,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/71fbf24f-3d84-4451-b7f1-97c5203594ea.jpg"
     ],
     "firstSeenAt": "2026-09-17T12:24:01.787Z",
-    "lastSeenAt": "2026-12-03T13:22:30.377Z"
+    "lastSeenAt": "2026-12-04T04:57:10.529Z"
   },
   {
     "adId": 1087043790,
@@ -386,5 +386,33 @@
     ],
     "firstSeenAt": "2026-11-26T13:16:42.546Z",
     "lastSeenAt": "2026-12-03T13:22:30.377Z"
+  },
+  {
+    "adId": 1098744944,
+    "link": "https://re.kufar.by/vi/1098744944",
+    "title": "однокомнатная квартира",
+    "priceByn": 900,
+    "priceUsd": 297,
+    "address": "Виктора Саяпина ул, 10, Гродно, Гродненская область",
+    "rooms": 6,
+    "area": 43,
+    "floor": 11,
+    "totalFloors": 18,
+    "repair": "Евро",
+    "prepayment": "Залог",
+    "listTime": "2026-12-03T19:02:14Z",
+    "images": [
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/8a2a6852-7db6-4cd5-9484-1e7c09b3012b.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/166fe467-d8a0-4051-aa97-93805ccf1678.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/c3f6e24c-afc3-4cac-a720-d1fd25fdcafa.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6f8ddf8c-b124-4556-b624-5affc71440a1.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/86cf2dca-05c4-4007-998c-a2916b86feb2.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cd2aebb8-abac-49aa-8eea-551782a30bc4.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/56be495f-ccc2-42d1-88db-f036227b03ea.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/68599174-2d69-4f20-b27d-41be5cc38a7f.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/eab4e41f-7da9-410d-8752-c1f3e14d0384.jpg"
+    ],
+    "firstSeenAt": "2026-12-04T04:57:10.529Z",
+    "lastSeenAt": "2026-12-04T04:57:10.529Z"
   }
 ]
