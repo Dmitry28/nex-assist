@@ -1,22 +1,5 @@
 [
   {
-    "link": "https://bid.cars/ru/lot/0-46364145/2026-Volkswagen-Atlas-1V2AC2CA4TC229035",
-    "title": "2026 Volkswagen Atlas, Cross Sport S...",
-    "vin": "1V2AC2CA4TC229035",
-    "lot": "0-46364145",
-    "odometer": "3k мили (4k km)",
-    "damage": "Столкноевение | Правая сторона",
-    "location": "Charlotte (NC)",
-    "currentBid": "$9,100",
-    "buyNow": "$18,001",
-    "engine": "4 cyl. 269HP",
-    "keys": "Salvage (North Carolina)",
-    "condition": "На ходу",
-    "auctionDate": "пн 7 дек., 15:30 GMT+1",
-    "auctionSource": "IAAI",
-    "seller": "State Farm Group Insurance"
-  },
-  {
     "link": "https://bid.cars/ru/lot/0-45501795/2024-Volkswagen-Atlas-1V2JR2CA3RC523985",
     "title": "2024 Volkswagen Atlas, 2.0T Se W/Tec...",
     "vin": "1V2JR2CA3RC523985",
@@ -24,8 +7,7 @@
     "odometer": "37k мили (59k km)",
     "damage": "Другой | Град",
     "location": "Springfield (MO)",
-    "currentBid": "$1,350",
-    "buyNow": "$17,900",
+    "currentBid": "$4,050",
     "engine": "4 cyl. 269HP",
     "keys": "Clear (Missouri)",
     "condition": "На ходу",
@@ -41,8 +23,7 @@
     "odometer": "28k мили (45k km)",
     "damage": "Столкноевение | Передний / задний",
     "location": "Minneapoli... (MN)",
-    "currentBid": "$0",
-    "buyNow": "$7,700",
+    "currentBid": "$4,650",
     "engine": "4 cyl. 269HP",
     "keys": "Salvage (Minnesota)",
     "condition": "На ходу",
@@ -58,7 +39,7 @@
     "odometer": "18k мили (29k km)",
     "damage": "Другой | Град",
     "location": "San Antoni... (TX)",
-    "currentBid": "$10,100",
+    "currentBid": "$14,000",
     "engine": "4 cyl. 269HP",
     "keys": "Original (Texas)",
     "condition": "На ходу",
@@ -74,13 +55,13 @@
     "odometer": "36k мили (58k km)",
     "damage": "Задняя часть",
     "location": "Hartford S... (CT)",
-    "currentBid": "$0",
+    "currentBid": "$9,500",
     "engine": "4 cyl. 269HP",
     "keys": "CT (South Carolina)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 18:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-77649016/2025-Volkswagen-Atlas-1V2WR2CA3SC569280",
@@ -90,13 +71,13 @@
     "odometer": "40k мили (65k km)",
     "damage": "Передняя часть",
     "location": "Hartford S... (CT)",
-    "currentBid": "$525",
+    "currentBid": "$3,500",
     "engine": "4 cyl. 269HP",
     "keys": "CT (Illinois)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 18:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-72388426/2024-Volkswagen-Atlas-1V2HR2CA1RC559138",
@@ -106,13 +87,13 @@
     "odometer": "25k мили (40k km)",
     "damage": "Передняя часть",
     "location": "Southern I... (IL)",
-    "currentBid": "$300",
+    "currentBid": "$1,350",
     "engine": "4 cyl. 269HP",
     "keys": "SC (Illinois)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-92103115/2024-Volkswagen-Atlas-1V2GR2CA0RC578548",
@@ -122,14 +103,13 @@
     "odometer": "22k мили (36k km)",
     "damage": "Сторона",
     "location": "Mobile (AL)",
-    "currentBid": "$0",
-    "buyNow": "$18,250",
+    "currentBid": "$250",
     "engine": "4 cyl. 269HP",
     "keys": "ST (Alabama)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-72452096/2026-Volkswagen-Atlas-1V2WC2CA5TC234573",
@@ -140,13 +120,12 @@
     "damage": "Сторона",
     "location": "Milwaukee... (WI)",
     "currentBid": "$525",
-    "buyNow": "$18,000",
     "engine": "4 cyl. 269HP",
     "keys": "RB (Florida)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-58145956/2026-Volkswagen-Atlas-1V2WN2CA0TC529302",
@@ -157,13 +136,12 @@
     "damage": "Незначительные вмятины / царапины",
     "location": "Milwaukee... (WI)",
     "currentBid": "$0",
-    "buyNow": "$16,000",
     "engine": "4 cyl. 269HP",
     "keys": "RB (Florida)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-78257406/2026-Volkswagen-Atlas-1V2HN2CA9TC527928",
@@ -173,13 +151,13 @@
     "odometer": "10k мили (17k km)",
     "damage": "Задняя часть",
     "location": "Hawaii - K... (HI)",
-    "currentBid": "$90",
+    "currentBid": "$350",
     "engine": "4 cyl. 269HP",
     "keys": "CT (Hawaii)",
     "condition": "На ходу",
     "auctionDate": "пн 7 дек., 23:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-75302676/2025-Volkswagen-Atlas-1V2JR2CA0SC519625",
@@ -190,13 +168,12 @@
     "damage": "Незначительные вмятины / царапины",
     "location": "Orlando South (FL)",
     "currentBid": "$17,200",
-    "buyNow": "$18,500",
     "engine": "4 cyl. 269HP",
     "keys": "CT (Florida)",
     "condition": "На ходу",
     "auctionDate": "вт 8 дек., 03:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/0-46382806/2023-Volkswagen-Atlas-1V2KP2CA6PC500241",
@@ -206,7 +183,7 @@
     "odometer": "44k мили (71k km)",
     "damage": "Столкноевение | Левая сторона",
     "location": "Scranton (PA)",
-    "currentBid": "$0",
+    "currentBid": "$25",
     "engine": "4 cyl. 235HP",
     "keys": "Salvage (Pennsylvania)",
     "condition": "На ходу",
@@ -238,7 +215,7 @@
     "odometer": "41k мили (66k km)",
     "damage": "Столкноевение | Правая сторона",
     "location": "Austin (TX)",
-    "currentBid": "$25",
+    "currentBid": "$1,050",
     "engine": "4 cyl. 269HP",
     "keys": "Original (Texas)",
     "condition": "На ходу",
@@ -254,7 +231,7 @@
     "odometer": "4k мили (7k km)",
     "damage": "Столкноевение | Задний",
     "location": "Fort Worth... (TX)",
-    "currentBid": "$6,800",
+    "currentBid": "$7,100",
     "engine": "4 cyl. 269HP",
     "keys": "Original (Texas)",
     "condition": "На ходу",
@@ -302,7 +279,7 @@
     "odometer": "48k мили (78k km)",
     "damage": "Другой | Град",
     "location": "Phoenix (AZ)",
-    "currentBid": "$25",
+    "currentBid": "$575",
     "engine": "4 cyl. 269HP",
     "keys": "Salvage (Arizona)",
     "condition": "На ходу",
@@ -340,7 +317,7 @@
     "condition": "На ходу",
     "auctionDate": "вт 8 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-70224796/2025-Volkswagen-Atlas-1V2WR2CA1SC542420",
@@ -357,7 +334,7 @@
     "condition": "На ходу",
     "auctionDate": "вт 8 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-66983146/2025-Volkswagen-Atlas-1V2WR2CAXSC566702",
@@ -373,7 +350,7 @@
     "condition": "На ходу",
     "auctionDate": "ср 9 дек., 03:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Non-insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/0-45872057/2024-Volkswagen-Atlas-1V2HR2CAXRC582661",
@@ -422,7 +399,7 @@
     "condition": "На ходу",
     "auctionDate": "ср 9 дек., 16:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-73895986/2024-Volkswagen-Atlas-1V2BR2CAXRC513832",
@@ -438,7 +415,7 @@
     "condition": "На ходу",
     "auctionDate": "ср 9 дек., 16:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/0-46370348/2024-Volkswagen-Atlas-1V2WR2CA6RC587170",
@@ -464,7 +441,7 @@
     "odometer": "6k мили (10k km)",
     "damage": "Столкноевение | Задний",
     "location": "Minneapoli... (MN)",
-    "currentBid": "$25",
+    "currentBid": "$125",
     "buyNow": "$19,000",
     "engine": "4 cyl. 269HP",
     "keys": "Salvage (Minnesota)",
@@ -497,13 +474,13 @@
     "odometer": "53k мили (86k km)",
     "damage": "Задняя часть",
     "location": "Andrews (TX)",
-    "currentBid": "$0",
+    "currentBid": "$5,200",
     "engine": "4 cyl. 269HP",
     "keys": "SV (Texas)",
     "condition": "На ходу",
     "auctionDate": "ср 9 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-62974266/2024-Volkswagen-Atlas-1V2WR2CA7RC619396",
@@ -535,7 +512,7 @@
     "condition": "На ходу",
     "auctionDate": "ср 9 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-70956246/2024-Volkswagen-Atlas-1V2WE2CA9RC223109",
@@ -617,7 +594,7 @@
     "condition": "На ходу",
     "auctionDate": "чт 10 дек., 16:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-73091176/2024-Volkswagen-Atlas-1V2FR2CA7RC521033",
@@ -633,7 +610,7 @@
     "condition": "На ходу",
     "auctionDate": "чт 10 дек., 16:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-67647976/2025-Volkswagen-Atlas-1V2WR2CA5SC525491",
@@ -650,7 +627,7 @@
     "condition": "На ходу",
     "auctionDate": "чт 10 дек., 16:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-69810736/2024-Volkswagen-Atlas-1V2LR2CAXRC598269",
@@ -667,7 +644,7 @@
     "condition": "На ходу",
     "auctionDate": "чт 10 дек., 16:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/0-46549914/2024-Volkswagen-Atlas-1V2WE2CAXRC235558",
@@ -750,7 +727,7 @@
     "condition": "На ходу",
     "auctionDate": "чт 10 дек., 19:00 GMT+1",
     "auctionSource": "COPART",
-    "seller": "Insurance Company"
+    "seller": "---"
   },
   {
     "link": "https://bid.cars/ru/lot/1-72299476/2024-Volkswagen-Atlas-1V2DR2CA7RC596788",
