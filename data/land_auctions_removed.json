@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "title": "Земельный участок по ул. Райгородская, 29",
+    "link": "http://gcn.by/properties/zemelnyj-uchastok-po-ul-rajgorodskaya-29/",
+    "price": "36 011,00 руб.",
+    "area": "0,1021 га",
+    "address": "г. Гродно, ул. Райгородская, 29",
+    "cadastralNumber": "440100000002013067",
+    "cadastralMapUrl": "https://map.nca.by/search/01a0c82b-27db-7269-b7e1-ed56981fbc4e",
+    "auctionDate": "Аукцион состоится 08.12.2026",
+    "applicationDeadline": "Заявления принимаются с 02.11.2026 по 02.12.2026",
+    "communications": "электроснабжение, газоснабжение, водоснабжение",
+    "images": [
+      "http://gcn.by/wp-content/uploads/2026/09/shaulyajskaya-perstunskaya-sajt.png"
+    ],
+    "salePrice": "102,9 тыс. руб."
+  },
+  {
+    "title": "Земельный участок по ул. Нектарная, 2",
+    "link": "http://gcn.by/properties/zemelnyj-uchastok-po-ul-nektarnaya-2/",
+    "price": "30 710,00 руб.",
+    "area": "0,1000 га",
+    "address": "г. Гродно, ул. Нектарная, 2",
+    "cadastralNumber": "440100000001015885",
+    "cadastralMapUrl": "https://map.nca.by/search/019ff50d-6dfa-737c-a05d-ef310e82d6e3",
+    "auctionDate": "Аукцион состоится 08.12.2026",
+    "applicationDeadline": "Заявления принимаются с 02.11.2026 по 02.12.2026",
+    "communications": "электроснабжение, газоснабжение, водоснабжение",
+    "images": [
+      "http://gcn.by/wp-content/uploads/2026/07/u6-nektarnaya-sajt.png"
+    ]
+  }
+]
