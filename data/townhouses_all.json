@@ -9,9 +9,9 @@
     "rooms": 4,
     "images": [],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z",
-    "priceByn": 455706,
-    "pricePerM2Byn": 3143
+    "lastSeenAt": "2026-12-10T19:17:12.266Z",
+    "priceByn": 452626,
+    "pricePerM2Byn": 3122
   },
   {
     "uid": "prometr:38539",
@@ -23,16 +23,16 @@
     "rooms": 4,
     "images": [],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z",
-    "priceByn": 547152,
-    "pricePerM2Byn": 2945
+    "lastSeenAt": "2026-12-10T19:17:12.266Z",
+    "priceByn": 543454,
+    "pricePerM2Byn": 2925
   },
   {
     "uid": "kufar:1067560511",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1067560511",
     "title": "ПРОДАЖА ТАУНХАУСОВ В ГРОДНО РАЙОН ''ЮЖНЫЙ''",
-    "priceByn": 405411,
+    "priceByn": 402671,
     "priceUsd": 133000,
     "area": 130,
     "plotArea": 2,
@@ -51,7 +51,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/56f44f2f-c48b-4895-b027-dbcbc5dffe49.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1027795543",
@@ -63,12 +63,13 @@
     "rooms": 5,
     "address": "Коммунальная ул, Гродно, Гродненская область",
     "images": [
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/688d6721-7eef-43e9-a404-a747badf0b5d.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/0b2dcc12-707d-4b7b-a20c-9405954d90bb.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/33e8c444-82f9-4db4-b41b-953f3c0d63d5.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/bfaa73dd-ff10-4226-af33-96dcdf795c0e.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1009941055",
@@ -165,7 +166,7 @@
     "link": "https://re.kufar.by/vi/1006986209",
     "title": "Двухуровневая квартира 93 м² с отдельным входом и огороженным участком",
     "priceByn": 293000,
-    "priceUsd": 96122,
+    "priceUsd": 96776,
     "area": 93,
     "plotArea": 2,
     "rooms": 4,
@@ -178,7 +179,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/edf79131-be99-4cd7-bb3b-3bfb2f68f338.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1024113988",
@@ -186,7 +187,7 @@
     "link": "https://re.kufar.by/vi/1024113988",
     "title": "Квартира в таунхаусе в 10 мин. от центра Гродно",
     "priceByn": 350000,
-    "priceUsd": 114822,
+    "priceUsd": 115603,
     "area": 196.5,
     "plotArea": 1.2,
     "rooms": 4,
@@ -214,7 +215,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6e98d72f-de42-48f4-9e19-4d7089240802.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1070672980",
@@ -222,7 +223,7 @@
     "link": "https://re.kufar.by/vi/1070672980",
     "title": "таунхаус ЖК Белые Росы",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 185.8,
     "plotArea": 2,
     "rooms": 3,
@@ -252,7 +253,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/0459d881-cd64-4898-a16d-0e504674756a.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1068925765",
@@ -260,7 +261,7 @@
     "link": "https://re.kufar.by/vi/1068925765",
     "title": "Продажа таунхауса в г. Гродно, ул. 17 Сентября, д",
     "priceByn": 770000,
-    "priceUsd": 252608,
+    "priceUsd": 254327,
     "area": 207.7,
     "plotArea": 2.94,
     "address": "17 Сентября ул, 59к2, Гродно, Гродненская область",
@@ -294,7 +295,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cfcfaa0a-cce1-4c23-bafc-07b2064f53b5.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1045707638",
@@ -302,7 +303,7 @@
     "link": "https://re.kufar.by/vi/1045707638",
     "title": "Таунхаусы ул. Коммунальная",
     "priceByn": 508000,
-    "priceUsd": 166656,
+    "priceUsd": 167790,
     "area": 127,
     "plotArea": 2,
     "rooms": 3,
@@ -320,14 +321,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/a17cea66-3a57-4f3a-86c0-6888da26f7da.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4172587",
     "source": "realt",
     "link": "https://realt.by/sale-cottages/object/4172587/",
     "title": "Гродно, Молодая ул.",
-    "priceByn": 609640,
+    "priceByn": 605520,
     "priceUsd": 200000,
     "area": 89,
     "plotArea": 1,
@@ -356,7 +357,7 @@
       "https://cdn.realt.by/img/55/e76f4e80-7864-11f1-b471-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4131531",
@@ -400,7 +401,7 @@
     "link": "https://realt.by/sale-cottages/object/4094226/",
     "title": "4-комнатная квартира 4 - таунхаус в микрорайоне Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 174.4,
     "plotArea": 1.85,
     "address": "Гродно Малыщинская ул. 22",
@@ -437,7 +438,7 @@
       "https://cdn.realt.by/img/55/9693f2dc-3709-11f1-b7b8-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4092569",
@@ -445,7 +446,7 @@
     "link": "https://realt.by/sale-cottages/object/4092569/",
     "title": "4-комнатная квартира 2-таунхаус в микрорайоне Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 174.8,
     "plotArea": 1.87,
     "address": "Гродно Малыщинская ул. 22",
@@ -485,7 +486,7 @@
       "https://cdn.realt.by/img/55/912772c0-34ce-11f1-a302-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4081184",
@@ -493,7 +494,7 @@
     "link": "https://realt.by/sale-cottages/object/4081184/",
     "title": "Гродно, 17 Сентября ул.",
     "priceByn": 770000,
-    "priceUsd": 252608,
+    "priceUsd": 254327,
     "area": 207.7,
     "plotArea": 2.94,
     "address": "Гродно 17 Сентября ул. 59 2",
@@ -528,7 +529,7 @@
       "https://static.realt.by/thumb/c/430x374/a4cdbf3923fb1de19050f2e518d77e07/kp/d/04243cpszdkp/b067781560.jpeg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4059196",
@@ -536,7 +537,7 @@
     "link": "https://realt.by/sale-cottages/object/4059196/",
     "title": "Гродно, проезд Калиновый 3-й",
     "priceByn": 291200,
-    "priceUsd": 95532,
+    "priceUsd": 96182,
     "area": 91,
     "plotArea": 1.83,
     "address": "Гродно проезд Калиновый 3-й 10",
@@ -561,14 +562,14 @@
       "https://cdn.realt.by/img/55/3c628636-6f4c-11f1-b977-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4050755",
     "source": "realt",
     "link": "https://realt.by/sale-cottages/object/4050755/",
     "title": "Гродно, 3-й Калиновый проезд",
-    "priceByn": 331949,
+    "priceByn": 329706,
     "priceUsd": 108900,
     "area": 99,
     "plotArea": 1.2,
@@ -583,14 +584,14 @@
       "https://cdn.realt.by/img/55/7b4f499e-13ce-11f1-9449-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4050744",
     "source": "realt",
     "link": "https://realt.by/sale-cottages/object/4050744/",
     "title": "Гродно, 3-й Калиновый проезд",
-    "priceByn": 315489,
+    "priceByn": 313357,
     "priceUsd": 103500,
     "area": 90,
     "plotArea": 1.2,
@@ -607,7 +608,7 @@
       "https://cdn.realt.by/img/55/9f29c070-13cd-11f1-9dc5-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4046453",
@@ -615,7 +616,7 @@
     "link": "https://realt.by/sale-cottages/object/4046453/",
     "title": "Гродно, Проезд Калиновый 4-й",
     "priceByn": 307830,
-    "priceUsd": 100987,
+    "priceUsd": 101675,
     "area": 99.3,
     "plotArea": 1.9,
     "address": "Гродно Проезд Калиновый 4-й 3",
@@ -637,7 +638,7 @@
       "https://cdn.realt.by/img/55/46a087e2-6f4c-11f1-aae9-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3895227",
@@ -665,7 +666,7 @@
     "link": "https://realt.by/sale-cottages/object/3799051/",
     "title": "Таунхаус в 10 минутах езды от центра Гродно",
     "priceByn": 350000,
-    "priceUsd": 114822,
+    "priceUsd": 115603,
     "area": 196.2,
     "plotArea": 1.2,
     "address": "Гродно Капличная ул.",
@@ -693,7 +694,7 @@
       "https://cdn.realt.by/img/55/e9a78d6a-963e-11f0-b3ce-0242ac120002"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3782727",
@@ -765,7 +766,7 @@
     "link": "https://realt.by/sale-cottages/object/3763750/",
     "title": "Таунхаус на ул. Капличной",
     "priceByn": 350000,
-    "priceUsd": 114822,
+    "priceUsd": 115603,
     "area": 192,
     "plotArea": 1.2,
     "address": "Гродно Капличная ул.",
@@ -790,7 +791,7 @@
       "https://cdn.realt.by/img/55/8dfe34d2-9e9f-11f0-af8f-0242ac120002"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3753228",
@@ -798,7 +799,7 @@
     "link": "https://realt.by/sale-cottages/object/3753228/",
     "title": "Гродно, Коммунальная ул.",
     "priceByn": 477000,
-    "priceUsd": 156486,
+    "priceUsd": 157551,
     "area": 127,
     "plotArea": 2.4,
     "address": "Гродно Коммунальная ул. 32",
@@ -819,14 +820,14 @@
       "https://cdn.realt.by/img/55/a36d4d1a-5a76-11f1-b662-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3590476",
     "source": "realt",
     "link": "https://realt.by/sale-cottages/object/3590476/",
     "title": "Таунхаусы в микрорайоне Девятовка-7",
-    "priceByn": 547152,
+    "priceByn": 543454,
     "priceUsd": 179500,
     "area": 209.8,
     "plotArea": 2,
@@ -861,14 +862,14 @@
       "https://cdn.realt.by/img/55/44526d7c-cdcf-11ef-b920-2236ceb6d16d"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3586000",
     "source": "realt",
     "link": "https://realt.by/sale-cottages/object/3586000/",
     "title": "Таунхаус в микрорайоне Девятовка-7",
-    "priceByn": 547152,
+    "priceByn": 543454,
     "priceUsd": 179500,
     "area": 209.8,
     "plotArea": 2,
@@ -902,7 +903,7 @@
       "https://cdn.realt.by/img/55/26e2fad6-c933-11ef-a45e-2236ceb6d16d"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3503522",
@@ -910,7 +911,7 @@
     "link": "https://realt.by/sale-cottages/object/3503522/",
     "title": "Таунхаус премиум-класса ЖК \"Белые Росы\" ул. Малыщинская (Девятовка-7)",
     "priceByn": 509000,
-    "priceUsd": 166984,
+    "priceUsd": 168120,
     "area": 185.8,
     "plotArea": 2,
     "address": "Гродно Малыщинская ул.",
@@ -940,7 +941,7 @@
       "https://cdn.realt.by/img/55/cbd1b236-67a2-11f0-918a-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1078845283",
@@ -990,7 +991,7 @@
     "link": "https://re.kufar.by/vi/1027793297",
     "title": "ПРОДАЖА ТАУНХАУСОВ В ГРОДНО",
     "priceByn": 501650,
-    "priceUsd": 164573,
+    "priceUsd": 165692,
     "area": 127,
     "rooms": 5,
     "address": "Коммунальная ул, Гродно, Гродненская область",
@@ -1003,14 +1004,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cd3d275f-bd5e-423f-8c87-62e998154faf.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1064330654",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1064330654",
     "title": "3 х комнатная Квартира в Таунхаусе",
-    "priceByn": 277386,
+    "priceByn": 275512,
     "priceUsd": 91000,
     "area": 88.3,
     "rooms": 3,
@@ -1030,7 +1031,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cf7db18b-0da5-4b7f-b63b-e9a238ddc82c.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1068287609",
@@ -1083,7 +1084,7 @@
     "link": "https://re.kufar.by/vi/1069987012",
     "title": "Квартира в блокированном доме на ул.Гонионской",
     "priceByn": 145000,
-    "priceUsd": 47569,
+    "priceUsd": 47893,
     "area": 65.4,
     "rooms": 4,
     "address": "Гонионская ул, Гродно, Гродненская область",
@@ -1102,7 +1103,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/5a9c6289-efb2-455c-a13b-d1245281101a.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1073812795",
@@ -1131,7 +1132,7 @@
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1005064263",
     "title": "4-комн. квартира 2 - таунхаус в микрорайоне Девятовка-7",
-    "priceByn": 547152,
+    "priceByn": 543454,
     "priceUsd": 179500,
     "area": 174.8,
     "rooms": 4,
@@ -1164,7 +1165,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/be7db705-e122-4d00-9d34-ab35161390b2.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1064066798",
@@ -1172,7 +1173,7 @@
     "link": "https://re.kufar.by/vi/1064066798",
     "title": "4-комн. квартира 3 в таунхаусе в м-не Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 174.7,
     "rooms": 4,
     "address": "Малыщинская ул, 22, Гродно, Гродненская область",
@@ -1204,7 +1205,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b27bbff9-4438-48bb-8ff2-deb8d1cc0cf6.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1064271586",
@@ -1212,7 +1213,7 @@
     "link": "https://re.kufar.by/vi/1064271586",
     "title": "4-комнатная квартира 2 - таунхаус в микрорайоне Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 174.8,
     "rooms": 4,
     "address": "Малыщинская ул, 22, Гродно, Гродненская область",
@@ -1251,7 +1252,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1c550eb7-9454-43cb-9393-76da4d935f11.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1064734622",
@@ -1259,7 +1260,7 @@
     "link": "https://re.kufar.by/vi/1064734622",
     "title": "4-комнатная квартира 4 - таунхаус в микрорайоне Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 174.4,
     "rooms": 4,
     "address": "Малыщинская ул, Гродно, Гродненская область",
@@ -1295,7 +1296,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/21722f2c-c4d7-49e6-b63e-5df84014cd34.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1011242756",
@@ -1303,7 +1304,7 @@
     "link": "https://re.kufar.by/vi/1011242756",
     "title": "Таунхаус-отличное решение",
     "priceByn": 310000,
-    "priceUsd": 101699,
+    "priceUsd": 102391,
     "area": 120,
     "rooms": 4,
     "address": "Молодая ул, 3А, Гродно, Гродненская область",
@@ -1331,14 +1332,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/56416d28-d52c-407f-a315-40bb7c590f91.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1054947753",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1054947753",
     "title": "Купить двухуровневый таунхаус, 3-й Калиновый проезд",
-    "priceByn": 315489,
+    "priceByn": 313357,
     "priceUsd": 103500,
     "area": 90,
     "rooms": 4,
@@ -1354,14 +1355,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/9bfce2d2-487a-4e7f-bfc2-d7fbd4b0196d.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1054951661",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1054951661",
     "title": "Купить таунхаус, г. Гродно, 3-й Калиновый проезд",
-    "priceByn": 331949,
+    "priceByn": 329706,
     "priceUsd": 108900,
     "area": 99,
     "rooms": 4,
@@ -1377,7 +1378,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b12e5ec2-a773-40ba-907d-77793bd039ca.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4170356",
@@ -1456,7 +1457,7 @@
     "link": "https://realt.by/sale-flats/object/4147599/",
     "title": "Стильный таунхаус в ЖК «Белые Росы». В современном районе Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 185.8,
     "rooms": 4,
     "address": "Гродно Малыщинская ул. 22",
@@ -1481,7 +1482,7 @@
       "https://cdn.realt.by/img/55/38e596dc-634a-11f1-803e-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4143683",
@@ -1489,7 +1490,7 @@
     "link": "https://realt.by/sale-flats/object/4143683/",
     "title": "Квартира в блокированном жилом доме с отдельным входом и собственным участком в Гродно",
     "priceByn": 168330,
-    "priceUsd": 55223,
+    "priceUsd": 55598,
     "area": 62,
     "rooms": 3,
     "address": "Гродно Крайний пер. 38",
@@ -1514,14 +1515,14 @@
       "https://cdn.realt.by/img/55/6317ad42-5ffc-11f1-bd08-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4137867",
     "source": "realt",
     "link": "https://realt.by/sale-flats/object/4137867/",
     "title": "2-комнатная квартира ул. Шоссейная д.9",
-    "priceByn": 115832,
+    "priceByn": 115049,
     "priceUsd": 38000,
     "area": 49.7,
     "rooms": 2,
@@ -1540,7 +1541,7 @@
       "https://cdn.realt.by/img/55/06e45f86-5a69-11f1-9814-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4132877",
@@ -1548,7 +1549,7 @@
     "link": "https://realt.by/sale-flats/object/4132877/",
     "title": "Квартира в блокированном доме на ул.Гонионской",
     "priceByn": 145000,
-    "priceUsd": 47569,
+    "priceUsd": 47893,
     "area": 65.4,
     "rooms": 4,
     "address": "Гродно Гонионская ул.",
@@ -1568,14 +1569,14 @@
       "https://cdn.realt.by/img/55/4526794c-568f-11f1-a299-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4116205",
     "source": "realt",
     "link": "https://realt.by/sale-flats/object/4116205/",
     "title": "2-комнатная квартира ул. Крайняя д.10",
-    "priceByn": 91446,
+    "priceByn": 90828,
     "priceUsd": 30000,
     "area": 34.6,
     "rooms": 2,
@@ -1594,7 +1595,7 @@
       "https://cdn.realt.by/img/55/0896e25e-4925-11f1-8b52-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4090649",
@@ -1602,7 +1603,7 @@
     "link": "https://realt.by/sale-flats/object/4090649/",
     "title": "4-комнатная квартира 3-таунхаус в микрорайоне Девятовка-7",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 174.7,
     "rooms": 4,
     "address": "Гродно Малыщинская ул. 22",
@@ -1635,7 +1636,7 @@
       "https://cdn.realt.by/img/55/1de1ac66-3345-11f1-8f83-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4072799",
@@ -1643,7 +1644,7 @@
     "link": "https://realt.by/sale-flats/object/4072799/",
     "title": "2 комнатная квартира ул. Пимена Панченко д.6",
     "priceByn": 60000,
-    "priceUsd": 19684,
+    "priceUsd": 19818,
     "area": 73,
     "rooms": 2,
     "address": "Гродно Пимена Панченко ул. 6",
@@ -1655,7 +1656,7 @@
       "https://cdn.realt.by/img/55/1bfb7e1c-274d-11f1-8418-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4044540",
@@ -1684,7 +1685,7 @@
     "source": "realt",
     "link": "https://realt.by/sale-flats/object/3987442/",
     "title": "2-комнатная квартира ул. Шоссейная д.9",
-    "priceByn": 76205,
+    "priceByn": 75690,
     "priceUsd": 25000,
     "area": 54.6,
     "rooms": 2,
@@ -1703,7 +1704,7 @@
       "https://cdn.realt.by/img/55/bd790a52-dffe-11f0-add6-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3949158",
@@ -1711,7 +1712,7 @@
     "link": "https://realt.by/sale-flats/object/3949158/",
     "title": "Двухуровневая квартира в таунхаусе",
     "priceByn": 289800,
-    "priceUsd": 95073,
+    "priceUsd": 95719,
     "area": 92,
     "rooms": 4,
     "address": "Гродно Мясницкая ул. 10 б",
@@ -1734,7 +1735,7 @@
       "https://cdn.realt.by/img/55/8a7095d0-c537-11f0-9a4e-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3916759",
@@ -1764,7 +1765,7 @@
     "source": "realt",
     "link": "https://realt.by/sale-flats/object/3888907/",
     "title": "Квартира в блокированном доме",
-    "priceByn": 274109,
+    "priceByn": 272257,
     "priceUsd": 89925,
     "area": 165,
     "rooms": 4,
@@ -1779,7 +1780,7 @@
       "https://cdn.realt.by/img/55/e0b95ac0-948c-11f0-acc2-0242ac120002"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3679550",
@@ -1787,7 +1788,7 @@
     "link": "https://realt.by/sale-flats/object/3679550/",
     "title": "Таунхаус — отличное решение",
     "priceByn": 310000,
-    "priceUsd": 101699,
+    "priceUsd": 102391,
     "area": 120,
     "rooms": 4,
     "address": "Гродно Молодая ул.",
@@ -1816,7 +1817,7 @@
       "https://cdn.realt.by/img/55/170039b0-06f7-11f0-8529-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:2541496",
@@ -1824,7 +1825,7 @@
     "link": "https://realt.by/sale-flats/object/2541496/",
     "title": "Таунхаус премиального уровня в Гродно - 610124",
     "priceByn": 539000,
-    "priceUsd": 176826,
+    "priceUsd": 178029,
     "area": 209.79,
     "rooms": 4,
     "address": "Гродно Старомалыщинская ул. 94",
@@ -1857,7 +1858,7 @@
       "https://static.realt.by/thumb/c/430x374/8e7c016729400d5e12cdca20e2e70572/w1/t/023313r2ktw1/a9950e810d.jpeg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:3799469",
@@ -1899,9 +1900,9 @@
     "rooms": 4,
     "images": [],
     "firstSeenAt": "2026-09-10T12:11:33.261Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z",
-    "priceByn": 546782,
-    "pricePerM2Byn": 2948
+    "lastSeenAt": "2026-12-10T19:17:12.266Z",
+    "priceByn": 543086,
+    "pricePerM2Byn": 2928
   },
   {
     "uid": "kufar:1084968186",
@@ -1950,7 +1951,7 @@
     "link": "https://realt.by/sale-flats/object/4232977/",
     "title": "3-комнатная квартира 29/50 в блокированном кирпичном жилом доме г. Гродно ул. Захарова 43",
     "priceByn": 225000,
-    "priceUsd": 73814,
+    "priceUsd": 74316,
     "area": 62.7,
     "rooms": 3,
     "address": "Гродно Захарова ул. 43",
@@ -1983,7 +1984,7 @@
       "https://cdn.realt.by/img/55/896b9dfc-b031-11f1-ba6f-2a7ee146d251"
     ],
     "firstSeenAt": "2026-09-14T13:40:11.826Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4233953",
@@ -1991,7 +1992,7 @@
     "link": "https://realt.by/sale-cottages/object/4233953/",
     "title": "Таунхаус в Гродно на ул. Артёма Боричевского",
     "priceByn": 540000,
-    "priceUsd": 177154,
+    "priceUsd": 178359,
     "area": 184.4,
     "plotArea": 5,
     "address": "Гродно Артема Боричевского ул.",
@@ -2024,7 +2025,7 @@
       "https://cdn.realt.by/img/55/485be3d0-b0fe-11f1-b2f6-2a7ee146d251"
     ],
     "firstSeenAt": "2026-09-15T12:35:05.922Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4234788",
@@ -2064,15 +2065,15 @@
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1085598948",
     "title": "ПРОДАЕТСЯ ШИКАРНЫЙ ТАУНХАУС В ЗАБОЛОТИ (ул. Богушовская)",
-    "priceByn": 609610,
+    "priceByn": 605490,
     "priceUsd": 199990,
     "area": 109.8,
     "rooms": 4,
     "address": "Богушовская ул, 5, Гродно, Гродненская область",
     "images": [
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/d13592e9-4e9d-461f-aa91-6e1567045ff1.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/2b9838f4-f701-463d-9658-d4b50149e81b.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/478a2388-4632-4d4b-bb1d-02f5b74927f1.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1b6429d9-28cd-4e70-a08e-76231e2b116d.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/c652c596-bb7e-4697-9520-3da82760c6bc.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/23957d7c-6ed5-4c6c-b5de-f65a4364f7a1.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/080a34a5-1fb1-4687-859f-fb4aeb707536.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/db79d169-836b-4172-bd36-911d60b85907.jpg",
@@ -2090,22 +2091,22 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fa65b205-efab-4b85-95be-42fb4bb8e443.jpg"
     ],
     "firstSeenAt": "2026-09-19T11:53:48.855Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1085978585",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1085978585",
     "title": "ПРОДАЕТСЯ ШИКАРНЫЙ ТАУНХАУС В ЗАБОЛОТИ (ул. Богушовская)",
-    "priceByn": 609610,
+    "priceByn": 605490,
     "priceUsd": 199990,
     "area": 109.8,
     "plotArea": 3.5,
     "rooms": 4,
     "address": "Богушовская ул, 5, Гродно, Гродненская область",
     "images": [
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1510c74a-704f-4b2d-bbbc-3882840675bc.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/22ced12f-5dbd-4489-938d-1e5c787151db.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b84c048d-f297-462a-a92c-2377b4ef07dc.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/c06b3db3-61b6-43bd-8358-665f98807045.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/209ce973-4499-4698-94e0-19c9bdbf5120.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6069ca08-135a-47b1-b38f-483722c3ca3d.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1a9d33e6-67f5-4b3d-bf22-0efd7b405df5.jpg",
@@ -2124,7 +2125,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/af36a681-3015-4b67-a93a-9ad7b7107367.jpg"
     ],
     "firstSeenAt": "2026-09-21T13:39:40.406Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4241179",
@@ -2132,7 +2133,7 @@
     "link": "https://realt.by/sale-flats/object/4241179/",
     "title": "2-комнатная квартира ул. Гоголя д.83/1",
     "priceByn": 165000,
-    "priceUsd": 54130,
+    "priceUsd": 54499,
     "area": 53.3,
     "rooms": 2,
     "address": "Гродно Гоголя ул. 83 1",
@@ -2150,7 +2151,7 @@
       "https://cdn.realt.by/img/55/3de69242-b7f2-11f1-889c-1609820e29bc"
     ],
     "firstSeenAt": "2026-09-24T12:36:42.980Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1086841405",
@@ -2186,7 +2187,7 @@
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1088111852",
     "title": "Таунхаус в ЖК Погораны, черта города, готов к проживанию",
-    "priceByn": 365784,
+    "priceByn": 363312,
     "priceUsd": 120000,
     "area": 86.6,
     "plotArea": 1.3,
@@ -2218,7 +2219,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/f400e040-02d6-4efd-bdbb-1ca3b8c9e81b.jpg"
     ],
     "firstSeenAt": "2026-10-07T10:49:05.250Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1088110760",
@@ -2263,7 +2264,7 @@
     "source": "realt",
     "link": "https://realt.by/sale-flats/object/4250967/",
     "title": "В продаже Таунхаус с собственным земельным участком в жилом комплексе Погораны",
-    "priceByn": 365784,
+    "priceByn": 363312,
     "priceUsd": 120000,
     "area": 86.6,
     "rooms": 3,
@@ -2292,7 +2293,7 @@
       "https://cdn.realt.by/img/55/3d4cdfc2-c1ba-11f1-983d-e664e23f0eaa"
     ],
     "firstSeenAt": "2026-10-07T10:49:05.250Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4253396",
@@ -2300,7 +2301,7 @@
     "link": "https://realt.by/sale-flats/object/4253396/",
     "title": "1-комнатная квартира  ул. Суворова д.236",
     "priceByn": 105000,
-    "priceUsd": 34447,
+    "priceUsd": 34681,
     "area": 27.1,
     "rooms": 1,
     "address": "Гродно Суворова ул. 236",
@@ -2320,7 +2321,7 @@
       "https://cdn.realt.by/img/55/fba9aeb4-c3e0-11f1-89b3-9e558fec14fd"
     ],
     "firstSeenAt": "2026-10-11T10:29:36.039Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4260134",
@@ -2328,7 +2329,7 @@
     "link": "https://realt.by/sale-flats/object/4260134/",
     "title": "таунхаус  ул. Старомалыщинская д.93",
     "priceByn": 705000,
-    "priceUsd": 231284,
+    "priceUsd": 232858,
     "area": 115,
     "rooms": 3,
     "address": "Гродно Старомалыщинская ул. 93",
@@ -2365,7 +2366,7 @@
       "https://cdn.realt.by/img/55/1f770958-cb8f-11f1-bfd4-a2773bac97bd"
     ],
     "firstSeenAt": "2026-10-19T09:29:22.958Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1091342518",
@@ -2426,7 +2427,7 @@
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1091327915",
     "title": "Таунхаус, 4 комн., тип 99, 98.8 м² - ЖК ''Погораны''",
-    "priceByn": 331278,
+    "priceByn": 329040,
     "priceUsd": 108680,
     "area": 98.8,
     "rooms": 4,
@@ -2438,14 +2439,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fc698bde-e669-4bd8-9293-25f66fe07876.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1091327916",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1091327916",
     "title": "Таунхаус, 4 комн., тип 99, 98.5 м² - ЖК ''Погораны''",
-    "priceByn": 330272,
+    "priceByn": 328040,
     "priceUsd": 108350,
     "area": 98.5,
     "rooms": 4,
@@ -2465,14 +2466,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/d6c59820-f548-427d-bc7a-2e406bb9dfd6.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1091305889",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1091305889",
     "title": "Таунхаус, 4 комн., тип 90, 91 м², Таунхаус 14,  1 - ЖК ''Погораны''",
-    "priceByn": 318994,
+    "priceByn": 316838,
     "priceUsd": 104650,
     "area": 91,
     "rooms": 4,
@@ -2492,7 +2493,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/69e0c270-8d98-47fc-acb1-89bfaa613b39.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1020199072",
@@ -2500,7 +2501,7 @@
     "link": "https://re.kufar.by/vi/1020199072",
     "title": "Таунхаус на ул. Капличной",
     "priceByn": 350000,
-    "priceUsd": 114822,
+    "priceUsd": 115603,
     "area": 192,
     "rooms": 3,
     "address": "Капличная ул, Гродно, Гродненская область",
@@ -2524,7 +2525,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/0e0dae13-a6fb-4edc-a202-c27a148e25e8.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1091342519",
@@ -2585,7 +2586,7 @@
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1091306609",
     "title": "4-комнатная квартира, тип 90, 91 м², Таунхаус 14, кв. 1 - ЖК ''Погораны''",
-    "priceByn": 318994,
+    "priceByn": 316838,
     "priceUsd": 104650,
     "area": 91,
     "rooms": 4,
@@ -2605,7 +2606,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/79b157bb-7f89-4615-a7b5-bab4823cacc4.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "realt:4273904",
@@ -2613,7 +2614,7 @@
     "link": "https://realt.by/sale-cottages/object/4273904/",
     "title": "Вертелишки, Тимирязева ул.",
     "priceByn": 398650,
-    "priceUsd": 130782,
+    "priceUsd": 131672,
     "area": 90,
     "plotArea": 2,
     "address": "Вертелишки Тимирязева ул. 45 4",
@@ -2641,7 +2642,7 @@
       "https://cdn.realt.by/img/55/95f1c890-dd35-11f1-92f0-1a934ea09ddb"
     ],
     "firstSeenAt": "2026-11-11T11:42:54.785Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1097278597",
@@ -2649,7 +2650,7 @@
     "link": "https://re.kufar.by/vi/1097278597",
     "title": "Таунхаус - жилье для тех, кто ценит простор, безопасность и свободу",
     "priceByn": 314630,
-    "priceUsd": 103218,
+    "priceUsd": 103921,
     "area": 100,
     "plotArea": 2,
     "rooms": 4,
@@ -2668,14 +2669,14 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/02b8282c-92a3-4a3e-a577-167bf5f97c68.jpg"
     ],
     "firstSeenAt": "2026-11-26T13:42:16.975Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   },
   {
     "uid": "kufar:1098759299",
     "source": "kufar",
     "link": "https://re.kufar.by/vi/1098759299",
     "title": "Квартира в блокированном доме",
-    "priceByn": 128024,
+    "priceByn": 127159,
     "priceUsd": 42000,
     "area": 45.7,
     "rooms": 2,
@@ -2684,6 +2685,6 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/4a66624c-dd6e-421f-b8ef-98a17c074a53.jpg"
     ],
     "firstSeenAt": "2026-12-04T05:05:46.613Z",
-    "lastSeenAt": "2026-12-09T17:38:15.579Z"
+    "lastSeenAt": "2026-12-10T19:17:12.266Z"
   }
 ]
