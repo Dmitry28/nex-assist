@@ -7,8 +7,8 @@
     "address": "г. Гродно, ул. Майская, 15",
     "cadastralNumber": "440100000001015945",
     "cadastralMapUrl": "https://map.nca.by/share/52471765-c20d-417a-99ec-eb601683c8ff",
-    "auctionDate": "Не указана",
-    "applicationDeadline": "Не указан",
+    "auctionDate": "Аукцион состоится 19.01.2026",
+    "applicationDeadline": "Заявления принимаются с 14.12.2026 по 13.01.2027",
     "communications": "электроснабжение, газоснабжение, водоснабжение",
     "images": [
       "https://gcn.by/wp-content/uploads/2026/12/majskaya-17-sajt-4.png",
@@ -27,8 +27,8 @@
     "address": "г. Гродно, ул. Филиппа Старовойтова, 1",
     "cadastralNumber": "440100000001015943",
     "cadastralMapUrl": "https://map.nca.by/share/21842697-83d4-4e16-9bcb-1b64c779063d",
-    "auctionDate": "Не указана",
-    "applicationDeadline": "Не указан",
+    "auctionDate": "Аукцион состоится 19.01.2026",
+    "applicationDeadline": "Заявления принимаются с 14.12.2026 по 13.01.2027",
     "communications": "электроснабжение, водоснабжение",
     "images": [
       "https://gcn.by/wp-content/uploads/2026/12/starovojtova-sajt-4.png",
@@ -141,43 +141,28 @@
   {
     "title": "Земельный участок по ул. Переломская, 9",
     "link": "http://gcn.by/properties/zemelnyj-uchastok-po-ul-perelomskaya-9/",
-    "price": "43 453,00 руб.",
-    "area": "0,1232 га",
-    "address": "г. Гродно, ул. Переломская, 9",
-    "cadastralNumber": "440100000002013066",
-    "cadastralMapUrl": "https://map.nca.by/share/e9f258cb-2e7e-463c-b06e-e7610cba8e2d",
-    "auctionDate": "Проведение аукциона планируется на IV квартал 2026 года — I квартал 2027 года",
+    "price": "Не найдено",
+    "area": "Не найдено",
+    "address": "Не найдено",
+    "cadastralNumber": "Не найдено",
+    "cadastralMapUrl": "",
+    "auctionDate": "Не указана",
     "applicationDeadline": "Не указан",
-    "communications": "электроснабжение, газоснабжение, водоснабжение",
-    "images": [
-      "https://gcn.by/wp-content/uploads/2026/09/perelomskaya-sajt-2.png",
-      "https://gcn.by/wp-content/uploads/2026/09/perelomskaya-sajt-3.png",
-      "https://gcn.by/wp-content/uploads/2026/09/perelomskaya-sajt-1.png",
-      "https://gcn.by/wp-content/uploads/2026/09/perelomskaya-sajt-2.png",
-      "https://gcn.by/wp-content/uploads/2026/09/perelomskaya-sajt-3.png"
-    ]
+    "communications": "Не указаны",
+    "images": []
   },
   {
     "title": "Земельный участок по пер. Серафимовича, 2-му",
     "link": "http://gcn.by/properties/zemelnyj-uchastok-po-per-serafimovicha-2-mu/",
-    "price": "70 049,00 руб.",
-    "area": "0,1104 га",
-    "address": "г. Гродно, пер. Серафимовича 2-й, 7А",
-    "cadastralNumber": "440100000002012968",
-    "cadastralMapUrl": "https://map.nca.by/share/bbd35370-839e-4cc7-998b-c5c457f6fbef",
-    "auctionDate": "Возможно проведение аукциона при обращении заинтересованного в приобретении объекта лица",
+    "price": "Не найдено",
+    "area": "Не найдено",
+    "address": "Не найдено",
+    "cadastralNumber": "Не найдено",
+    "cadastralMapUrl": "",
+    "auctionDate": "Не указана",
     "applicationDeadline": "Не указан",
-    "communications": "электроснабжение, газоснабжение, водоснабжение",
-    "images": [
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-6.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-1.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-2.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-3.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-4.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-5.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-6.png",
-      "https://gcn.by/wp-content/uploads/2026/01/serafimovicha-sajt-1.png"
-    ]
+    "communications": "Не указаны",
+    "images": []
   },
   {
     "title": "Жилой дом по ул. Юбилейная, 11",
@@ -191,32 +176,24 @@
     "applicationDeadline": "Не указан",
     "communications": "Не указаны",
     "images": [
-      "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-4.png",
       "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-1.png",
       "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-2.png",
       "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-3.png",
-      "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-4.png",
-      "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-1.png"
+      "https://gcn.by/wp-content/uploads/2025/02/yubilejnaya-4.png"
     ]
   },
   {
     "title": "Земельный участок У-3 по ул. Максима Танка",
     "link": "http://gcn.by/properties/zemelnyj-uchastok-u-3-po-ul-maksima-tanka/",
-    "price": "72 961 руб.",
-    "area": "0,1019 га",
-    "address": "г. Гродно, ул. Сергея Болгарина, 2Б",
-    "cadastralNumber": "440100000002012131",
+    "price": "Не найдено",
+    "area": "Не найдено",
+    "address": "Не найдено",
+    "cadastralNumber": "Не найдено",
     "cadastralMapUrl": "",
-    "auctionDate": "Планируется актуализация землеустроительной документации с изменением целевого назначения земельного участка",
+    "auctionDate": "Не указана",
     "applicationDeadline": "Не указан",
-    "communications": "электроснабжение, газоснабжение, водоснабжение",
-    "images": [
-      "https://gcn.by/wp-content/uploads/2023/06/U-2-Bolgarina-Tanka-2-2.png",
-      "https://gcn.by/wp-content/uploads/2023/06/U-2-Bolgarina-Tanka-1-1.png",
-      "https://gcn.by/wp-content/uploads/2023/06/U-2-Bolgarina-Tanka-3-1.png",
-      "https://gcn.by/wp-content/uploads/2023/06/U-2-Bolgarina-Tanka-2-2.png",
-      "https://gcn.by/wp-content/uploads/2023/06/U-2-Bolgarina-Tanka-1-1.png"
-    ]
+    "communications": "Не указаны",
+    "images": []
   },
   {
     "title": "Земельный участок У-2 по ул. Максима Танка",
