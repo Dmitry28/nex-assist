@@ -13,19 +13,19 @@
   {
     "module": "kufar",
     "trackedSince": "2026-09-05T11:04:21.332Z",
-    "lastChangeAt": "2026-12-12T19:02:07.076Z"
+    "lastChangeAt": "2026-12-13T18:35:04.503Z"
   },
   {
     "module": "kufar-rent-flat",
     "trackedSince": "2026-09-05T11:06:37.655Z",
-    "lastQuietReportAt": "2026-12-06T12:46:44.520Z",
+    "lastQuietReportAt": "2026-12-13T18:35:24.562Z",
     "lastChangeAt": "2026-10-05T10:56:52.359Z"
   },
   {
     "module": "kufar-rent-long",
     "trackedSince": "2026-09-05T11:06:38.927Z",
     "lastChangeAt": "2026-12-04T04:57:07.030Z",
-    "lastQuietReportAt": "2026-11-22T12:07:29.012Z"
+    "lastQuietReportAt": "2026-12-13T18:35:26.055Z"
   },
   {
     "module": "realt",
@@ -40,18 +40,18 @@
   {
     "module": "bamper",
     "trackedSince": "2026-09-05T11:09:20.708Z",
-    "lastChangeAt": "2026-12-12T19:07:39.351Z"
+    "lastChangeAt": "2026-12-13T18:39:53.395Z"
   },
   {
     "module": "pogorany",
     "trackedSince": "2026-09-05T11:09:32.501Z",
-    "lastQuietReportAt": "2026-12-06T12:53:01.898Z",
+    "lastQuietReportAt": "2026-12-13T18:41:13.006Z",
     "lastChangeAt": "2026-11-25T14:00:33.873Z"
   },
   {
     "module": "townhouses",
     "trackedSince": "2026-09-05T11:11:14.262Z",
-    "lastChangeAt": "2026-12-07T14:27:25.700Z"
+    "lastChangeAt": "2026-12-13T18:43:59.091Z"
   },
   {
     "module": "ghb",
@@ -62,18 +62,18 @@
   {
     "module": "mosty-jobs",
     "trackedSince": "2026-09-05T11:11:38.821Z",
-    "lastChangeAt": "2026-12-12T19:12:22.521Z"
+    "lastChangeAt": "2026-12-13T18:44:43.087Z"
   },
   {
     "module": "idriver",
     "trackedSince": "2026-09-14T13:37:28.266Z",
     "lastChangeAt": "2026-09-17T12:31:17.871Z",
-    "lastQuietReportAt": "2026-12-06T12:52:52.092Z"
+    "lastQuietReportAt": "2026-12-13T18:40:59.761Z"
   },
   {
     "module": "razborf",
     "trackedSince": "2026-11-23T13:51:42.162Z",
     "lastChangeAt": "2026-11-23T13:51:42.162Z",
-    "lastQuietReportAt": "2026-12-06T12:52:55.473Z"
+    "lastQuietReportAt": "2026-12-13T18:41:03.252Z"
   }
 ]
