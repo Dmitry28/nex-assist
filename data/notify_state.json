@@ -3,17 +3,17 @@
     "module": "land-auctions",
     "trackedSince": "2026-09-05T11:00:40.259Z",
     "lastQuietReportAt": "2026-11-22T12:00:16.300Z",
-    "lastChangeAt": "2026-12-10T18:56:18.577Z"
+    "lastChangeAt": "2026-12-14T20:01:46.294Z"
   },
   {
     "module": "bid-cars",
     "trackedSince": "2026-09-05T11:02:13.356Z",
-    "lastChangeAt": "2026-12-12T18:59:30.413Z"
+    "lastChangeAt": "2026-12-14T20:05:32.800Z"
   },
   {
     "module": "kufar",
     "trackedSince": "2026-09-05T11:04:21.332Z",
-    "lastChangeAt": "2026-12-13T18:35:04.503Z"
+    "lastChangeAt": "2026-12-14T20:09:13.000Z"
   },
   {
     "module": "kufar-rent-flat",
@@ -30,17 +30,17 @@
   {
     "module": "realt",
     "trackedSince": "2026-09-05T11:07:23.309Z",
-    "lastChangeAt": "2026-12-12T19:03:48.625Z"
+    "lastChangeAt": "2026-12-14T20:11:56.305Z"
   },
   {
     "module": "av-by",
     "trackedSince": "2026-09-05T11:07:56.508Z",
-    "lastChangeAt": "2026-12-12T19:04:41.203Z"
+    "lastChangeAt": "2026-12-14T20:12:21.313Z"
   },
   {
     "module": "bamper",
     "trackedSince": "2026-09-05T11:09:20.708Z",
-    "lastChangeAt": "2026-12-13T18:39:53.395Z"
+    "lastChangeAt": "2026-12-14T20:15:28.716Z"
   },
   {
     "module": "pogorany",
@@ -51,7 +51,7 @@
   {
     "module": "townhouses",
     "trackedSince": "2026-09-05T11:11:14.262Z",
-    "lastChangeAt": "2026-12-13T18:43:59.091Z"
+    "lastChangeAt": "2026-12-14T20:19:40.711Z"
   },
   {
     "module": "ghb",
@@ -62,7 +62,7 @@
   {
     "module": "mosty-jobs",
     "trackedSince": "2026-09-05T11:11:38.821Z",
-    "lastChangeAt": "2026-12-13T18:44:43.087Z"
+    "lastChangeAt": "2026-12-14T20:20:28.756Z"
   },
   {
     "module": "idriver",
