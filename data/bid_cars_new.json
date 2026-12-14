@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "link": "https://bid.cars/ru/lot/0-45597131/2026-Volkswagen-Atlas-1V2KN2CA2TC555107",
+    "title": "2026 Volkswagen Atlas, Se With Techn...",
+    "vin": "1V2KN2CA2TC555107",
+    "lot": "0-45597131",
+    "odometer": "3k мили (5k km)",
+    "damage": "Столкноевение | Правая сторона",
+    "location": "Chicago-South (IL)",
+    "currentBid": "$0",
+    "engine": "4 cyl. 269HP",
+    "keys": "Salvage (Illinois)",
+    "condition": "На ходу",
+    "auctionDate": "вт 22 дек., 16:30 GMT+1",
+    "auctionSource": "IAAI",
+    "seller": "Progressive Casualty Insurance"
+  }
+]
