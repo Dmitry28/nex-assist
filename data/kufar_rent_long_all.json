@@ -27,8 +27,8 @@
     "adId": 1063816828,
     "link": "https://re.kufar.by/vi/1063816828",
     "title": "Квартира полностью со всем необходимым для проживания",
-    "priceByn": 1650,
-    "priceUsd": 546,
+    "priceByn": 1500,
+    "priceUsd": 494,
     "address": "Виктора Саяпина ул, 4Б, Гродно, Гродненская область",
     "rooms": 3,
     "area": 64,
@@ -37,14 +37,26 @@
     "repair": "Евро",
     "listTime": "2026-12-11T04:29:20Z",
     "images": [
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/55f5a19a-c7ab-4346-87c0-664fc5aff5a9.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/d6c5bcff-02c3-4473-8c75-98f3839891b9.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/e30da58e-bbfd-47cc-97a2-62db29f0559b.jpg",
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/df493f00-310f-4290-9383-92acfb83b7f3.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fe3aaa67-820b-4056-a5c1-3f46eb49bd38.jpg"
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fe3aaa67-820b-4056-a5c1-3f46eb49bd38.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1cea3a51-32c8-4be7-9ce6-1735a1054c13.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/e64b4e57-7080-4459-bd51-9c9310512ad8.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6a6829e5-5dd0-4605-b071-ecc0f7aec30a.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/d9478b3b-b4aa-462d-9244-5a748dc5ab0b.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/58759122-8297-4e7a-9958-ef0184cb6389.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/11d75e93-a661-4a37-a711-028f2898488d.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/e02ae6bd-8b28-4935-bbd7-907d9a0b0997.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/2391f1f6-fb74-4294-bc69-2652b0439f60.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/f0f418d1-c667-4c86-9507-4c4a5f62637e.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/a718c7c4-5ddb-4776-a7ba-7c5058e907ed.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/130a5477-9e19-4b65-9b25-160ad26be0a6.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/f7257be0-17e5-4adc-aea5-c4be4c46b9b2.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/26119abf-53a5-4168-989a-50a97436a82d.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:43:12.972Z",
-    "lastSeenAt": "2026-12-14T20:11:10.299Z"
+    "lastSeenAt": "2026-12-15T23:57:49.774Z"
   },
   {
     "adId": 1080055437,
@@ -232,7 +244,7 @@
     "link": "https://re.kufar.by/vi/1085461217",
     "title": "Однокомнатная квартира",
     "priceByn": 1100,
-    "priceUsd": 364,
+    "priceUsd": 362,
     "address": "Виктора Саяпина ул, 10, Гродно, Гродненская область",
     "rooms": 1,
     "area": 40,
@@ -250,7 +262,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/71fbf24f-3d84-4451-b7f1-97c5203594ea.jpg"
     ],
     "firstSeenAt": "2026-09-17T12:24:01.787Z",
-    "lastSeenAt": "2026-12-14T20:11:10.299Z"
+    "lastSeenAt": "2026-12-15T23:57:49.774Z"
   },
   {
     "adId": 1087043790,
