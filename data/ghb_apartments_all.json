@@ -62,7 +62,7 @@
     "minPricePerM2Byn": 2250,
     "maxPricePerM2Byn": 4900,
     "firstSeenAt": "2026-08-04T15:50:53.592Z",
-    "lastSeenAt": "2026-10-20T09:06:38.259Z"
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   },
   {
     "url": "https://ghb.by/ru/construction/nedvizhimost-dogovor/8337/",
@@ -104,7 +104,7 @@
     "minPricePerM2Byn": 4000,
     "maxPricePerM2Byn": 4000,
     "firstSeenAt": "2026-08-04T15:50:53.592Z",
-    "lastSeenAt": "2026-10-20T09:06:38.259Z"
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   },
   {
     "url": "https://ghb.by/ru/construction/nedvizhimost/8760/",
@@ -114,7 +114,7 @@
     "minPricePerM2Byn": 4200,
     "maxPricePerM2Byn": 5400,
     "firstSeenAt": "2026-08-04T15:50:53.592Z",
-    "lastSeenAt": "2026-10-20T09:06:38.259Z"
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   },
   {
     "url": "https://ghb.by/ru/construction/nedvizhimost/7181/",
@@ -124,7 +124,7 @@
     "minPricePerM2Byn": 1185,
     "maxPricePerM2Byn": 3500,
     "firstSeenAt": "2026-08-04T15:50:53.592Z",
-    "lastSeenAt": "2026-10-20T09:06:38.259Z"
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   },
   {
     "url": "https://ghb.by/ru/construction/nedvizhimost/6429/",
@@ -134,7 +134,7 @@
     "minPricePerM2Byn": 2148,
     "maxPricePerM2Byn": 2950,
     "firstSeenAt": "2026-08-04T15:50:53.592Z",
-    "lastSeenAt": "2026-10-20T09:06:38.259Z"
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   },
   {
     "url": "https://ghb.by/ru/construction/nedvizhimost-dogovor/8703/",
@@ -162,12 +162,11 @@
     "url": "https://ghb.by/ru/construction/nedvizhimost-dogovor/9262/",
     "id": 9262,
     "type": "apartment",
-    "title": "Микрорайон многоквартирной жилой застройки в районе улиц Калиновского–Весенней в г. Гродно. Жилой дом № 7 со встроенными нежилыми помещениями",
-    "onlineRegistration": "С 18.09.2026 бронирование квартир будет производиться без онлайн регистрации",
+    "title": "Микрорайон многоквартирной жилой застройки в районе улиц Калиновского – Весенней в г. Гродно. Жилой дом № 7 со встроенными нежилыми помещениями",
     "minPricePerM2Byn": 2920,
-    "maxPricePerM2Byn": 3500,
+    "maxPricePerM2Byn": 4500,
     "firstSeenAt": "2026-09-07T13:19:07.511Z",
-    "lastSeenAt": "2026-09-17T12:34:41.605Z"
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   },
   {
     "url": "https://ghb.by/ru/construction/nedvizhimost-dogovor/9291/",
@@ -190,5 +189,27 @@
     "maxPricePerM2Byn": 96000,
     "firstSeenAt": "2026-10-12T11:31:03.414Z",
     "lastSeenAt": "2026-10-20T09:06:38.259Z"
+  },
+  {
+    "url": "https://ghb.by/ru/construction/nedvizhimost-dogovor/9466/",
+    "id": 9466,
+    "type": "apartment",
+    "title": "Проект застройки, магистральные инженерные сети и улицы микрорайонов «Южный – 8,10» в г. Гродно. Жилой дом № 26",
+    "onlineRegistration": "Онлайн регистрация будет проходить 21 декабря 2026г. в 10.00",
+    "minPricePerM2Byn": 2450,
+    "maxPricePerM2Byn": 98000,
+    "firstSeenAt": "2026-12-18T10:19:35.765Z",
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
+  },
+  {
+    "url": "https://ghb.by/ru/construction/nedvizhimost-dogovor/9406/",
+    "id": 9406,
+    "type": "apartment",
+    "title": "Застройка территории в границах проспекта Румлёвского, улиц Белуша и Понемуньской в г. Гродно. Жилой дом №6",
+    "onlineRegistration": "С 01.12.2026 бронирование квартир производится без онлайн регистрации",
+    "minPricePerM2Byn": 2850,
+    "maxPricePerM2Byn": 3300,
+    "firstSeenAt": "2026-12-18T10:19:35.765Z",
+    "lastSeenAt": "2026-12-18T10:19:35.765Z"
   }
 ]
