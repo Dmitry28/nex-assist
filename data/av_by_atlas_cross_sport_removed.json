@@ -363,5 +363,32 @@
     "renewedAt": "2026-12-01T10:30:49+0000",
     "removedAt": "2026-12-08T15:04:14.660Z",
     "soldNotifiedAt": "2026-12-08T15:04:39.695Z"
+  },
+  {
+    "id": 145901828,
+    "url": "https://cars.av.by/volkswagen/atlas-cross-sport/145901828",
+    "title": "Volkswagen Atlas Cross Sport 2025",
+    "priceUsd": 37700,
+    "priceByn": 114646,
+    "brand": "Volkswagen",
+    "model": "Atlas Cross Sport",
+    "year": 2025,
+    "mileageKm": 5707,
+    "engineCapacity": "2,0",
+    "engineType": "бензин",
+    "transmission": "автомат",
+    "bodyType": "внедорожник 5 дв.",
+    "driveType": "передний привод",
+    "color": "синий",
+    "vinPartial": "1V2DE2C**********",
+    "location": "Кобрин, Брестская обл.",
+    "sellerName": "GrandAuto Brest",
+    "publishedAt": "2026-11-21T13:17:59+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0017/0082/7135.jpg",
+    "firstSeenAt": "2026-11-23T13:49:42.622Z",
+    "lastSeenAt": "2026-12-17T10:44:39.684Z",
+    "renewedAt": "2026-12-13T08:15:55+0000",
+    "removedAt": "2026-12-19T09:47:35.319Z",
+    "soldNotifiedAt": "2026-12-19T09:48:03.504Z"
   }
 ]
