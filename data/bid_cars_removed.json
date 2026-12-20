@@ -1692,5 +1692,23 @@
     "seller": "Geico",
     "removedAt": "2026-12-19T09:41:05.900Z",
     "removalNotifiedAt": "2026-12-19T09:41:05.900Z"
+  },
+  {
+    "link": "https://bid.cars/ru/lot/0-46602045/2023-Volkswagen-Atlas-1V2LP2CA8PC542916",
+    "title": "2023 Volkswagen Atlas, 2.0T Se",
+    "vin": "1V2LP2CA8PC542916",
+    "lot": "0-46602045",
+    "odometer": "59k мили (95k km)",
+    "damage": "Столкноевение | Правая сторона",
+    "location": "Pensacola (FL)",
+    "currentBid": "$0",
+    "engine": "4 cyl. 235HP",
+    "keys": "Rebuildable (Florida)",
+    "condition": "На ходу",
+    "auctionDate": "чт 24 дек., 16:30 GMT+1",
+    "auctionSource": "IAAI",
+    "seller": "Progressive Casualty Insurance",
+    "removedAt": "2026-12-20T09:46:55.607Z",
+    "removalNotifiedAt": "2026-12-20T09:46:55.607Z"
   }
 ]
