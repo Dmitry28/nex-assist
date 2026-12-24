@@ -8,12 +8,12 @@
   {
     "module": "bid-cars",
     "trackedSince": "2026-09-05T11:02:13.356Z",
-    "lastChangeAt": "2026-12-23T10:57:46.532Z"
+    "lastChangeAt": "2026-12-24T10:58:48.256Z"
   },
   {
     "module": "kufar",
     "trackedSince": "2026-09-05T11:04:21.332Z",
-    "lastChangeAt": "2026-12-23T11:00:21.981Z"
+    "lastChangeAt": "2026-12-24T11:01:31.752Z"
   },
   {
     "module": "kufar-rent-flat",
@@ -24,13 +24,13 @@
   {
     "module": "kufar-rent-long",
     "trackedSince": "2026-09-05T11:06:38.927Z",
-    "lastChangeAt": "2026-12-19T09:46:21.118Z",
+    "lastChangeAt": "2026-12-24T11:04:04.835Z",
     "lastQuietReportAt": "2026-12-13T18:35:26.055Z"
   },
   {
     "module": "realt",
     "trackedSince": "2026-09-05T11:07:23.309Z",
-    "lastChangeAt": "2026-12-23T11:04:54.449Z"
+    "lastChangeAt": "2026-12-24T11:04:55.383Z"
   },
   {
     "module": "av-by",
@@ -40,7 +40,7 @@
   {
     "module": "bamper",
     "trackedSince": "2026-09-05T11:09:20.708Z",
-    "lastChangeAt": "2026-12-23T11:08:13.023Z"
+    "lastChangeAt": "2026-12-24T11:07:28.477Z"
   },
   {
     "module": "pogorany",
@@ -62,7 +62,7 @@
   {
     "module": "mosty-jobs",
     "trackedSince": "2026-09-05T11:11:38.821Z",
-    "lastChangeAt": "2026-12-23T11:13:22.287Z"
+    "lastChangeAt": "2026-12-24T11:12:42.207Z"
   },
   {
     "module": "idriver",
