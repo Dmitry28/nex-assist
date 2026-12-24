@@ -15,19 +15,19 @@
     "source": "bamper:atlas-front-bumper",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:06:25.112Z"
+    "lastNonEmptyAt": "2026-12-24T11:05:42.786Z"
   },
   {
     "source": "bamper:atlas-hood",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:06:42.567Z"
+    "lastNonEmptyAt": "2026-12-24T11:06:04.273Z"
   },
   {
     "source": "bamper:atlas-headlight-left",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:06:56.677Z"
+    "lastNonEmptyAt": "2026-12-24T11:06:15.728Z"
   },
   {
     "source": "bamper:atlas-radiator-support",
@@ -39,17 +39,17 @@
     "source": "pogorany",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:08:51.395Z"
+    "lastNonEmptyAt": "2026-12-24T11:08:14.639Z"
   },
   {
     "source": "ghb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:11:24.835Z"
+    "lastNonEmptyAt": "2026-12-24T11:10:53.416Z"
   },
   {
     "source": "mosty:gsz",
-    "zeroRuns": 56,
+    "zeroRuns": 57,
     "alertedAt": 52,
     "lastNonEmptyAt": "2026-10-15T08:49:19.182Z"
   },
@@ -57,25 +57,25 @@
     "source": "mosty:rabota",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:13:22.285Z"
+    "lastNonEmptyAt": "2026-12-24T11:12:41.763Z"
   },
   {
     "source": "mosty:joblab",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:13:22.285Z"
+    "lastNonEmptyAt": "2026-12-24T11:12:41.763Z"
   },
   {
     "source": "mosty:evroopt",
-    "zeroRuns": 9,
-    "alertedAt": 3,
+    "zeroRuns": 10,
+    "alertedAt": 10,
     "lastNonEmptyAt": "2026-12-13T18:44:43.085Z"
   },
   {
     "source": "mosty:crb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:13:22.287Z"
+    "lastNonEmptyAt": "2026-12-24T11:12:42.206Z"
   },
   {
     "source": "mosty:fair",
@@ -92,42 +92,42 @@
     "source": "idriver:atlas-cross-sport",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:08:42.389Z"
+    "lastNonEmptyAt": "2026-12-24T11:08:07.402Z"
   },
   {
     "source": "bamper:rear-left-door-molding",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:06:10.912Z"
+    "lastNonEmptyAt": "2026-12-24T11:05:31.016Z"
   },
   {
     "source": "razborf",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:08:45.717Z"
+    "lastNonEmptyAt": "2026-12-24T11:08:10.599Z"
   },
   {
     "source": "bamper:atlas-panoramic-roof-glass",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:07:10.703Z"
+    "lastNonEmptyAt": "2026-12-24T11:06:37.511Z"
   },
   {
     "source": "bamper:atlas-steering-airbag",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:07:39.747Z"
+    "lastNonEmptyAt": "2026-12-24T11:06:49.207Z"
   },
   {
     "source": "bamper:atlas-front-bumper-bracket",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:07:51.496Z"
+    "lastNonEmptyAt": "2026-12-24T11:07:10.675Z"
   },
   {
     "source": "bamper:atlas-radiator-deflector",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-23T11:08:13.022Z"
+    "lastNonEmptyAt": "2026-12-24T11:07:28.476Z"
   }
 ]

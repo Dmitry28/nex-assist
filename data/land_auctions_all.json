@@ -72,15 +72,17 @@
   {
     "title": "Земельный участок по ул. Богатой, 9А",
     "link": "http://gcn.by/properties/zemelnyj-uchastok-po-ul-bogatoj-9a/",
-    "price": "Не найдено",
-    "area": "Не найдено",
-    "address": "Не найдено",
-    "cadastralNumber": "Не найдено",
-    "cadastralMapUrl": "",
-    "auctionDate": "Не указана",
+    "price": "35 437,00 руб.",
+    "area": "0,1023 га",
+    "address": "г. Гродно,  ул. Богатая, 9А",
+    "cadastralNumber": "440100000002013060",
+    "cadastralMapUrl": "https://map.nca.by/share/927fa0e7-cc81-4a20-8f74-ab8b11a245f5",
+    "auctionDate": "Проведение аукциона планируется на IV квартал 2026 года — I квартал 2027 года",
     "applicationDeadline": "Не указан",
-    "communications": "Не указаны",
-    "images": []
+    "communications": "электроснабжение, газоснабжение, водоснабжение, водоотведение",
+    "images": [
+      "http://gcn.by/wp-content/uploads/2026/10/u2-bogataya-sajt-1.png"
+    ]
   },
   {
     "title": "Земельный участок по ул. Райгородская, 35",
