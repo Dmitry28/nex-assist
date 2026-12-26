@@ -27,7 +27,7 @@
     "source": "bamper:atlas-headlight-left",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-24T11:06:15.728Z"
+    "lastNonEmptyAt": "2026-12-26T10:55:56.324Z"
   },
   {
     "source": "bamper:atlas-radiator-support",
@@ -39,35 +39,35 @@
     "source": "pogorany",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-25T11:24:37.871Z"
+    "lastNonEmptyAt": "2026-12-26T11:03:32.681Z"
   },
   {
     "source": "ghb",
-    "zeroRuns": 1,
+    "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-24T11:10:53.416Z"
+    "lastNonEmptyAt": "2026-12-26T11:05:20.398Z"
   },
   {
     "source": "mosty:gsz",
-    "zeroRuns": 58,
-    "alertedAt": 52,
+    "zeroRuns": 59,
+    "alertedAt": 59,
     "lastNonEmptyAt": "2026-10-15T08:49:19.182Z"
   },
   {
     "source": "mosty:rabota",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-25T11:28:56.289Z"
+    "lastNonEmptyAt": "2026-12-26T11:08:05.004Z"
   },
   {
     "source": "mosty:joblab",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-25T11:28:56.290Z"
+    "lastNonEmptyAt": "2026-12-26T11:08:05.004Z"
   },
   {
     "source": "mosty:evroopt",
-    "zeroRuns": 11,
+    "zeroRuns": 12,
     "alertedAt": 10,
     "lastNonEmptyAt": "2026-12-13T18:44:43.085Z"
   },
@@ -75,7 +75,7 @@
     "source": "mosty:crb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-25T11:28:56.290Z"
+    "lastNonEmptyAt": "2026-12-26T11:08:05.005Z"
   },
   {
     "source": "mosty:fair",
@@ -98,13 +98,13 @@
     "source": "bamper:rear-left-door-molding",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-24T11:05:31.016Z"
+    "lastNonEmptyAt": "2026-12-26T10:50:14.388Z"
   },
   {
     "source": "razborf",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-25T11:24:32.857Z"
+    "lastNonEmptyAt": "2026-12-26T11:03:28.064Z"
   },
   {
     "source": "bamper:atlas-panoramic-roof-glass",
