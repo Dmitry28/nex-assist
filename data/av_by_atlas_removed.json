@@ -2321,5 +2321,31 @@
     "lastSeenAt": "2026-12-21T11:20:00.988Z",
     "removedAt": "2026-12-23T11:05:22.803Z",
     "soldNotifiedAt": "2026-12-23T11:05:56.761Z"
+  },
+  {
+    "id": 147777890,
+    "url": "https://cars.av.by/volkswagen/atlas/147777890",
+    "title": "Volkswagen Atlas 2024",
+    "priceUsd": 37300,
+    "priceByn": 112806,
+    "brand": "Volkswagen",
+    "model": "Atlas",
+    "year": 2024,
+    "mileageKm": 24000,
+    "engineCapacity": "2,0",
+    "engineType": "бензин",
+    "transmission": "автомат",
+    "bodyType": "внедорожник 5 дв.",
+    "driveType": "подключаемый полный привод",
+    "color": "серый",
+    "vinPartial": "1V2CR2C**********",
+    "location": "Гродно",
+    "sellerName": "Павел",
+    "publishedAt": "2026-12-22T15:36:09+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0017/6945/6586.jpg",
+    "firstSeenAt": "2026-12-23T11:05:56.761Z",
+    "lastSeenAt": "2026-12-23T11:05:56.761Z",
+    "removedAt": "2026-12-26T10:49:29.651Z",
+    "soldNotifiedAt": "2026-12-26T10:49:56.179Z"
   }
 ]
