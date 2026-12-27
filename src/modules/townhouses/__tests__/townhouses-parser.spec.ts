@@ -1,4 +1,5 @@
-import { dedupe, fromKufar, fromRealt } from '../townhouses.service';
+import { dedupe } from '../../../common/utils/dedupe-listings';
+import { fromKufar, fromRealt } from '../townhouses.service';
 import { extractBuildingLinks, parseMoney, parseUnits } from '../townhouses-prometr-parser.service';
 
 // Trimmed from the real prometr.by markup for ЖК Белые Росы.

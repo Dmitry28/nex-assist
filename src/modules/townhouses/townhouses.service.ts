@@ -1,6 +1,7 @@
 import { ConflictException, Injectable, Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { SnapshotService } from '../../common/snapshot.service';
+import { dedupe } from '../../common/utils/dedupe-listings';
 import { TOWNHOUSE_KEYWORDS, matchesKeywords } from '../../common/utils/keyword-filter';
 import { pruneStale, STALE_AFTER_DAYS } from '../../common/utils/prune-stale';
 import { hasPriceChanged } from '../../common/utils/price-change';
@@ -14,7 +15,6 @@ import {
   type TownhouseListing,
   type TownhousePriceChange,
   type TownhouseSnapshotEntry,
-  type TownhouseSource,
   type TownhouseSourceResult,
   type TownhousesResult,
 } from './dto/townhouse-listing.dto';
@@ -260,33 +260,6 @@ export class TownhousesService {
 
 const keepTown = (l: TownhouseListing): boolean =>
   matchesKeywords([l.title, l.description ?? '', l.address ?? ''].join(' '), TOWNHOUSE_KEYWORDS);
-
-/**
- * Same property on two sites → one entry. Prefers whichever source was collected first.
- *
- * Matching is deliberately restricted to *different* sources. Price plus area is a decent
- * cross-site fingerprint but not a unique key — within one feed, unrelated units routinely
- * share both (identical layouts in the same development), and collapsing those would silently
- * hide real listings.
- */
-export const dedupe = (listings: TownhouseListing[]): TownhouseListing[] => {
-  const byUid = new Map<string, TownhouseListing>();
-  const seenBySource = new Map<string, TownhouseSource>();
-  for (const l of listings) {
-    if (byUid.has(l.uid)) continue;
-    // Bucket the price: the sites recompute USD from BYN, so the same unit differs by a few
-    // hundred between fetches. Same area to 0.1 m² and price within ~1k is one property.
-    const key =
-      l.priceUsd && l.area ? `${Math.round(l.priceUsd / 1000)}|${l.area.toFixed(1)}` : null;
-    if (key !== null) {
-      const owner = seenBySource.get(key);
-      if (owner !== undefined && owner !== l.source) continue;
-      if (owner === undefined) seenBySource.set(key, l.source);
-    }
-    byUid.set(l.uid, l);
-  }
-  return [...byUid.values()];
-};
 
 export const fromKufar = (
   listings: Array<{

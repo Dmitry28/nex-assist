@@ -22,6 +22,7 @@ import { LandAuctionsModule } from './modules/land-auctions/land-auctions.module
 import { MostyJobsModule } from './modules/mosty-jobs/mosty-jobs.module';
 import { PogoranyModule } from './modules/pogorany/pogorany.module';
 import { RealtModule } from './modules/realt/realt.module';
+import { FlatsSaleModule } from './modules/flats-sale/flats-sale.module';
 import { TownhousesModule } from './modules/townhouses/townhouses.module';
 
 @Module({
@@ -70,6 +71,7 @@ import { TownhousesModule } from './modules/townhouses/townhouses.module';
     RazborfModule,
     PogoranyModule,
     TownhousesModule,
+    FlatsSaleModule,
     GhbModule,
     MostyJobsModule,
   ],
