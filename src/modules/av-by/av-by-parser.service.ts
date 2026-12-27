@@ -67,6 +67,8 @@ export class AvByParserService {
       timeoutMs: SCRAPFLY_TIMEOUT_MS,
       maxBytes: MAX_HTML_SIZE_BYTES,
       country: 'by',
+      // Free proxies did not open av.by when measured (15.10.2026) — one race, not three.
+      races: 1,
     });
 
     if (html === null) throw new Error('av.by: every fetch rung failed');
