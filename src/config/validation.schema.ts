@@ -108,6 +108,9 @@ export const validationSchema = Joi.object({
   TOWNHOUSES_REALT_FLATS_URL: Joi.string().uri().default(TOWNHOUSES_DEFAULTS.REALT_FLATS_URL),
   TELEGRAM_POGORANY_CHAT_ID: Joi.string().optional(),
 
+  // Flats for sale in Grodno (kufar + realt)
+  TELEGRAM_FLATS_SALE_CHAT_ID: Joi.string().optional(),
+
   // mosty-jobs module — job vacancies in Мостовский район (gsz, rabota, joblab, kufar)
   MOSTY_JOBS_GSZ_URL: Joi.string().uri().default(MOSTY_JOBS_DEFAULTS.GSZ_SEARCH_URL),
   MOSTY_JOBS_RABOTA_URL: Joi.string().uri().default(MOSTY_JOBS_DEFAULTS.RABOTA_SEARCH_URL),
