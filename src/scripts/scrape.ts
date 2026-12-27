@@ -13,6 +13,7 @@
  *   npm run scrape:kufar        # kufar only
  *   npm run scrape:realt        # realt only
  *   npm run scrape townhouses   # townhouses only
+ *   npm run scrape:flats-sale   # flats-sale only
  *
  * TODO: replace with a proper persistent deployment — see _TODO.md in the
  * land-auctions module.
@@ -23,6 +24,7 @@ import { AppModule } from '../app.module';
 import { AvByService } from '../modules/av-by/av-by.service';
 import { BamperService } from '../modules/bamper/bamper.service';
 import { BidCarsService } from '../modules/bid-cars/bid-cars.service';
+import { FlatsSaleService } from '../modules/flats-sale/flats-sale.service';
 import { GhbService } from '../modules/ghb/ghb.service';
 import { IdriverService } from '../modules/idriver/idriver.service';
 import { RazborfService } from '../modules/razborf/razborf.service';
@@ -60,6 +62,7 @@ type Module =
   | 'ghb'
   | 'mosty-jobs'
   | 'townhouses'
+  | 'flats-sale'
   | 'all';
 
 function parseModule(): Module {
@@ -79,11 +82,12 @@ function parseModule(): Module {
     arg === 'pogorany' ||
     arg === 'ghb' ||
     arg === 'mosty-jobs' ||
-    arg === 'townhouses'
+    arg === 'townhouses' ||
+    arg === 'flats-sale'
   )
     return arg;
   console.error(
-    `Unknown module: "${arg}". Valid options: land, bid-cars, kufar, kufar-rent-flat, kufar-rent-long, realt, av-by, bamper, idriver, razborf, pogorany, ghb, mosty-jobs, townhouses`,
+    `Unknown module: "${arg}". Valid options: land, bid-cars, kufar, kufar-rent-flat, kufar-rent-long, realt, av-by, bamper, idriver, razborf, pogorany, ghb, mosty-jobs, townhouses, flats-sale`,
   );
   process.exit(1);
 }
@@ -154,6 +158,10 @@ async function bootstrap(): Promise<void> {
 
     if (target === 'all' || target === 'townhouses') {
       await runModule('Townhouses', () => app.get(TownhousesService).run());
+    }
+
+    if (target === 'all' || target === 'flats-sale') {
+      await runModule('FlatsSale', () => app.get(FlatsSaleService).run());
     }
 
     if (target === 'all' || target === 'ghb') {
