@@ -6,7 +6,7 @@ import { sleep } from '../utils/sleep';
  *
  *   1. plain HTTP fetch   free,  ~1s   — works for kufar, realt, prometr, ghb, pogorany
  *   2. local browser      free,  ~9s   — needed where a plain fetch meets a JS challenge
- *   3. free proxies       free,  ≤20s  — geo-fenced sites, public proxies of their country
+ *   3. free proxies       free,  ≤75s  — geo-fenced sites, public proxies of their country
  *   4. managed chain      paid        — needed where every free rung is refused
  *
  * A rung is only reached when the one above it fails, so a site that answers a plain request

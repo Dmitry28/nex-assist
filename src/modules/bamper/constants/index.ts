@@ -20,10 +20,16 @@ export const CLOUDFLARE_RETRY_DELAY_MS = 30_000;
 
 /**
  * Max wall-clock time for a full scrape cycle — watchdog resets isRunning if exceeded.
- * 10 min: several feeds + a first-run dump of the whole inventory (dozens of throttled
- * Telegram sends) can legitimately run a few minutes.
+ * 10 min fired mid-run on 26.12 and 27.12. Same as the per-module cap in `scripts/scrape.ts`:
+ * past that the daily run has moved on, so a higher value would mean nothing.
  */
-export const RUN_TIMEOUT_MS = 10 * 60 * 1000;
+export const RUN_TIMEOUT_MS = 20 * 60 * 1000;
+
+/**
+ * No new feed starts after this long. The summary and snapshots are written at the end, so the
+ * run must finish inside RUN_TIMEOUT_MS or lose what it has already found.
+ */
+export const FEED_START_DEADLINE_MS = 12 * 60 * 1000;
 
 /** Delay between feeds to avoid overlapping Puppeteer navigations (ms). */
 export const INTER_FEED_DELAY_MS = 1_000;
@@ -31,7 +37,7 @@ export const INTER_FEED_DELAY_MS = 1_000;
 /**
  * Feeds that may fail in a row before the rest of the run is skipped. A feed that fails has
  * already burned the whole ladder (browser, free proxies, every paid provider, two 30s browser
- * retries) — about 3.5 min. When the cause is shared (Cloudflare, spent provider credits) the
+ * retries) — about 3-5 min. When the cause is shared (Cloudflare, spent provider credits) the
  * next feeds fail the same way: on 28.11 all 12 did, and the run spent 42 minutes finding out.
  */
 export const MAX_CONSECUTIVE_FEED_FAILURES = 3;

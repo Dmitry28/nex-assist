@@ -1,6 +1,7 @@
 import { Injectable, Logger, type OnModuleDestroy } from '@nestjs/common';
 import puppeteer, { type Browser } from 'rebrowser-puppeteer';
 import { BROWSER_USER_AGENT } from '../utils/scraping';
+import { sleep } from '../utils/sleep';
 import { fetchEscalating } from './escalating-fetch';
 import { fetchViaFreeProxy } from './free-proxies';
 import { ScrapingClient } from './scraping-client.service';
@@ -16,6 +17,13 @@ const BROWSER_ARGS = [
 /** Settle time after load so a JS challenge can clear before the DOM is captured (ms). */
 const BROWSER_SETTLE_MS = 8_000;
 
+/**
+ * Waits before repeating a plain request answered with 429 (ms). The site is reachable and only
+ * wants a pause: kufar does this several times a run, and escalating instead lost the rest of a
+ * feed whenever the browser was refused too (25-27.12.2026).
+ */
+const RATE_LIMIT_WAITS_MS = [15_000, 30_000];
+
 export interface EscalatingHtmlOptions {
   /** Shown in log lines — usually the feed key. */
   label: string;
@@ -28,6 +36,8 @@ export interface EscalatingHtmlOptions {
   maxBytes: number;
   /** Proxy country for the free-proxy and paid rungs, when the site is geo-restricted. */
   country?: string;
+  /** Free-proxy races per page (see free-proxies.ts); 1 for a site they rarely open. */
+  races?: number;
   /**
    * Ask the paid rung to render the page in a real browser. Rendering is billed on top of the
    * anti-bot tier, so it is opt-in: only sites whose content is behind a JS gate need it
@@ -100,8 +110,22 @@ export class EscalatingHtmlFetcher implements OnModuleDestroy {
     });
   }
 
-  /** Rung 1 — plain request. */
+  /** Rung 1 — plain request, repeated after a pause while the site answers 429. */
   private async plain(url: string, o: EscalatingHtmlOptions): Promise<string | null> {
+    for (const waitMs of RATE_LIMIT_WAITS_MS) {
+      const result = await this.plainOnce(url, o);
+      if (result !== 'rate-limited') return result.html;
+      this.logger.warn(`${o.label}: rate limited — repeating in ${waitMs / 1000}s`);
+      await sleep(waitMs);
+    }
+    const last = await this.plainOnce(url, o);
+    return last === 'rate-limited' ? null : last.html;
+  }
+
+  private async plainOnce(
+    url: string,
+    o: EscalatingHtmlOptions,
+  ): Promise<{ html: string | null } | 'rate-limited'> {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), o.timeoutMs);
     try {
@@ -114,23 +138,23 @@ export class EscalatingHtmlFetcher implements OnModuleDestroy {
       });
       if (!res.ok) {
         this.logger.warn(`${o.label}: HTTP ${res.status} for ${url}`);
-        return null;
+        return res.status === 429 ? 'rate-limited' : { html: null };
       }
       // Cheap early exit before buffering the body.
       const contentLength = Number(res.headers.get('content-length'));
       if (contentLength > o.maxBytes) {
         this.logger.warn(`${o.label}: Content-Length ${contentLength} exceeds limit — skipping`);
-        return null;
+        return { html: null };
       }
       const html = await res.text();
       if (html.length > o.maxBytes) {
         this.logger.warn(`${o.label}: response too large (${html.length} bytes) — skipping`);
-        return null;
+        return { html: null };
       }
-      return o.isUsable(html) ? html : null;
+      return { html: o.isUsable(html) ? html : null };
     } catch (err) {
       this.logger.error(`${o.label}: failed to fetch ${url}`, err);
-      return null;
+      return { html: null };
     } finally {
       clearTimeout(timer);
     }

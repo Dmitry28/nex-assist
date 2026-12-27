@@ -1,4 +1,13 @@
-import { parseProxyList } from '../free-proxies';
+import type { Logger } from '@nestjs/common';
+import { fetch } from 'undici';
+import { fetchViaFreeProxy, parseProxyList } from '../free-proxies';
+
+jest.mock('undici', () => ({
+  fetch: jest.fn(),
+  ProxyAgent: class {
+    close = (): Promise<void> => Promise.resolve();
+  },
+}));
 
 describe('parseProxyList', () => {
   it('keeps public IPv4 HTTP proxies as ip:port', () => {
@@ -22,5 +31,46 @@ describe('parseProxyList', () => {
       'http://999.1.1.1:80',
     ].join('\n');
     expect(parseProxyList(list)).toEqual([]);
+  });
+});
+
+describe('fetchViaFreeProxy', () => {
+  const PAGE = 'https://site.by/';
+  const logger = { log: jest.fn(), warn: jest.fn() } as unknown as Logger;
+  const fetchMock = fetch as unknown as jest.Mock;
+
+  /** One listed proxy; `outcomes` are its answers in order (true = the page, false = a drop). */
+  const setup = (outcomes: boolean[]) => {
+    fetchMock.mockReset();
+    fetchMock.mockImplementation((url: string) => {
+      if (url === PAGE) {
+        return outcomes.shift()
+          ? Promise.resolve({ ok: true, text: () => Promise.resolve('page') })
+          : Promise.reject(new Error('dropped'));
+      }
+      const body = url.includes('proxifly') ? 'http://93.84.1.2:8080' : '{"data":[]}';
+      return Promise.resolve({ ok: true, text: () => Promise.resolve(body) });
+    });
+  };
+  // Proxy state is kept per country, so each test uses its own.
+  const run = (country: string) =>
+    fetchViaFreeProxy(PAGE, {
+      logger,
+      label: 'feed',
+      country,
+      isUsable: html => html === 'page',
+      maxBytes: 100,
+    });
+
+  it('tries the only listed proxy again after it drops a connection', async () => {
+    setup([false, true]);
+    expect(await run('aa')).toBe('page');
+  });
+
+  it('keeps a proxy that worked, through a page it then fails', async () => {
+    setup([true, false, false, false, true]);
+    expect(await run('bb')).toBe('page');
+    expect(await run('bb')).toBeNull();
+    expect(await run('bb')).toBe('page');
   });
 });

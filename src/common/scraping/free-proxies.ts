@@ -6,8 +6,8 @@ import { BROWSER_USER_AGENT } from '../utils/scraping';
 /**
  * Free rung for geo-fenced sites: public proxies of the site's country, tried before the paid
  * providers. Measured in nexo-assist (2026-10-13): Belarusian proxies open idriver, av.by and
- * bamper, not bid.cars. They live for minutes, so this rung often fails — it only saves credits
- * when it works; the paid chain stays the guarantee.
+ * bamper, not bid.cars. They are flaky, so a page gets several races — still, this rung only saves
+ * credits when it works; the paid chain stays the guarantee.
  */
 
 // Two public lists, re-checked by their maintainers every few minutes. Two because each is thin
@@ -40,9 +40,14 @@ const LISTS: readonly { url: (country: string) => string; read: (body: string) =
 ];
 const LIST_TIMEOUT_MS = 5_000;
 const MAX_LIST_LENGTH = 1024 * 1024;
-/** Proxies tried at once, and the cap on the whole race — the paid rung still needs its time. */
+/** Proxies tried at once, and the cap on one race — connecting alone takes them 5-15 s. */
 const RACE_SIZE = 3;
-const RACE_CAP_MS = 20_000;
+const RACE_CAP_MS = 25_000;
+/**
+ * Races per page. Often a country has one working proxy and it drops every third connection or so
+ * (measured 27.12.2026), so a single failure says little about it.
+ */
+const DEFAULT_RACES = 3;
 
 // Addresses a list entry must never point us at: loopback, private, link-local (cloud metadata),
 // CGNAT, documentation, benchmark, multicast, reserved.
@@ -79,7 +84,8 @@ export const parseProxyList = (text: string): string[] =>
     )
     .map(([, ip, port]) => `${ip}:${port}`);
 
-// Per process — one daily run. A proxy that failed leaves the list; the one that worked goes first.
+// Per process — one daily run. A proxy that failed leaves the list, and an emptied list is fetched
+// again. The one that worked goes first and stays, whatever it does later.
 const lists = new Map<string, Promise<string[]>>();
 const lastGood = new Map<string, string>();
 
@@ -106,21 +112,33 @@ export interface FreeProxyOptions {
   /** ISO country code, e.g. `by`. */
   country: string;
   isUsable: (html: string) => boolean;
-  timeoutMs: number;
   maxBytes: number;
+  /** Races before giving up; 1 for a site the proxies rarely open. */
+  races?: number;
 }
 
 /**
- * Races a few of the country's free proxies; the first to return a usable page wins. Returns
- * null when none did. https only: the proxy then just tunnels TLS, so all a stranger's proxy can
- * do is fail — it cannot read or alter the page.
+ * Races a few of the country's free proxies, up to `races` times; the first to return a usable
+ * page wins. Returns null when none did. https only: the proxy then just tunnels TLS, so all a
+ * stranger's proxy can do is fail — it cannot read or alter the page.
  */
 export const fetchViaFreeProxy = async (
   url: string,
   o: FreeProxyOptions,
 ): Promise<string | null> => {
   if (!url.startsWith('https://')) return null;
+  for (let i = 0; i < (o.races ?? DEFAULT_RACES); i++) {
+    const result = await raceProxies(url, o);
+    if (result === 'none-listed') return null;
+    if (result.html !== null) return result.html;
+  }
+  return null;
+};
 
+const raceProxies = async (
+  url: string,
+  o: FreeProxyOptions,
+): Promise<{ html: string | null } | 'none-listed'> => {
   const listed = lists.get(o.country) ?? loadList(o.country);
   lists.set(o.country, listed);
   const sticky = lastGood.get(o.country);
@@ -132,11 +150,11 @@ export const fetchViaFreeProxy = async (
     // The lists turn over every few minutes — ask again next time rather than give up for the run.
     lists.delete(o.country);
     o.logger.warn(`${o.label}: no free ${o.country} proxy listed`);
-    return null;
+    return 'none-listed';
   }
 
   const race = new AbortController();
-  const timer = setTimeout(() => race.abort(), Math.min(o.timeoutMs, RACE_CAP_MS));
+  const timer = setTimeout(() => race.abort(), RACE_CAP_MS);
   const attempt = async (proxy: string): Promise<{ proxy: string; html: string }> => {
     const dispatcher = new ProxyAgent(`http://${proxy}`);
     try {
@@ -158,16 +176,14 @@ export const fetchViaFreeProxy = async (
     const { proxy, html } = await Promise.any(picks.map(attempt));
     lastGood.set(o.country, proxy);
     o.logger.log(`${o.label}: fetched via free ${o.country} proxy ${proxy}`);
-    return html;
+    return { html };
   } catch {
     // Whatever failed through a stranger's proxy says something about that proxy, not the URL.
-    if (sticky && picks.includes(sticky)) lastGood.delete(o.country);
-    lists.set(
-      o.country,
-      listed.then(all => all.filter(p => !picks.includes(p))),
-    );
+    const rest = (await listed).filter(p => !picks.includes(p));
+    if (rest.length > 0) lists.set(o.country, Promise.resolve(rest));
+    else lists.delete(o.country);
     o.logger.warn(`${o.label}: ${picks.length} free ${o.country} proxies failed`);
-    return null;
+    return { html: null };
   } finally {
     clearTimeout(timer);
     // The losers' requests: nobody waits for them.

@@ -59,6 +59,6 @@ The keys in the local `.env` are empty. The real values are GitHub Actions secre
 
 Before the paid chain, a source with a `country` (av.by, idriver, e-rabota, bamper) races three
 public proxies of that country (`src/common/scraping/free-proxies.ts`, lists from proxifly and
-geonode). They live for minutes, so the rung often fails — then the paid chain serves the page as
-before. `fetched via free by proxy …` in the log is a page that cost no credits; `… free by
+geonode). They are flaky, so each page gets up to three races, and a proxy that worked once
+is kept for the whole run. When all races fail, the paid chain serves the page as before. `fetched via free by proxy …` in the log is a page that cost no credits; `… free by
 proxies failed` is normal. Measured 15.10.2026: idriver and bamper came through, av.by did not.
