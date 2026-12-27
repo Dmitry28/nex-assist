@@ -207,6 +207,7 @@ export const mapListing = (ad: RawAd): KufarListing => {
   const plotArea = toNum(getParam(ad.ad_parameters, 'size_area'));
   const rooms = toNum(getParam(ad.ad_parameters, 'rooms'));
   const yearBuilt = toNum(getParam(ad.ad_parameters, 'year_built'));
+  const condition = toStr(getParam(ad.ad_parameters, 'condition', 'vl'));
 
   const propertyType =
     toStr(getParam(ad.ad_parameters, 'garage_type', 'vl')) ??
@@ -251,6 +252,7 @@ export const mapListing = (ad: RawAd): KufarListing => {
     plotArea,
     rooms,
     yearBuilt,
+    condition,
     seller,
     propertyType,
     features: features.length > 0 ? features : undefined,

@@ -105,6 +105,14 @@ export const TOWNHOUSES_DEFAULTS = {
   REALT_FLATS_URL: 'https://realt.by/grodno-region/sale/flats/?sortType=createdAt',
 } as const;
 
+export const FLATS_SALE_DEFAULTS = {
+  // `rms=v.or:2,3` — two or three rooms, filtered by Kufar itself.
+  KUFAR_URL: 'https://re.kufar.by/l/grodno/kupit/kvartiru?cur=USD&rms=v.or%3A2%2C3&size=30',
+  // realt redirects `?rooms=` to the whole country, so rooms are filtered in code. Despite the
+  // `grodno-region` path this feed carries Grodno city only (561 of 561 checked, Dec 2026).
+  REALT_URL: 'https://realt.by/grodno-region/sale/flats/?sortType=createdAt',
+} as const;
+
 export const AV_BY_DEFAULTS = {
   // Generation landing pages, not `/filter?brands[0][brand]=...`: since 06.10.2026 the filter
   // page ignores its query and serves the whole catalogue (~101k adverts) even to a real

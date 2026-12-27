@@ -19,6 +19,8 @@ export class KufarListing {
   @ApiPropertyOptional() rooms?: number;
   /** Year built (houses). */
   @ApiPropertyOptional() yearBuilt?: number;
+  /** Market label as Kufar words it: "Новое" (new build) or "Вторичное" (resale). */
+  @ApiPropertyOptional() condition?: string;
   /** Seller/account name. */
   @ApiPropertyOptional() seller?: string;
   /** Human-readable property type (e.g. "Машиноместо", "Дача"). */

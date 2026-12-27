@@ -28,6 +28,7 @@
     "scrape:idriver": "ts-node -r tsconfig-paths/register src/scripts/scrape.ts idriver",
     "scrape:razborf": "ts-node -r tsconfig-paths/register src/scripts/scrape.ts razborf",
     "scrape:pogorany": "ts-node -r tsconfig-paths/register src/scripts/scrape.ts pogorany",
+    "scrape:flats-sale": "ts-node -r tsconfig-paths/register src/scripts/scrape.ts flats-sale",
     "scrape:ghb": "ts-node -r tsconfig-paths/register src/scripts/scrape.ts ghb",
     "scrape:mosty-jobs": "ts-node -r tsconfig-paths/register src/scripts/scrape.ts mosty-jobs",
     "notify:test": "ts-node -r tsconfig-paths/register src/scripts/notify-test.ts",
