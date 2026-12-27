@@ -9,6 +9,8 @@ import type { JobVacancy } from './dto/job-vacancy.dto';
 
 /**
  * Vacancy card title anchor on the gsz.gov.by search results page:
+ *   <a href="/registration/vacancy/{id}/" title="…">TITLE</a>
+ * and, until mid-Oct 2026:
  *   <a href="/registration/employer/vacancy/{id}/detail-public/?source=search" title="…">TITLE</a>
  *
  * Two things about `{id}` and the query string, both learned the hard way. The site moved from
@@ -17,11 +19,15 @@ import type { JobVacancy } from './dto/job-vacancy.dto';
  * "0 cards" and the source counted as down every single run. Ids are matched loosely and the
  * query is optional, so neither change can silence the source again.
  *
+ * The path itself then moved too (mid-Oct 2026): `/registration/vacancy/{id}/`, with the old
+ * `employer/…/detail-public/` form answering 404. Both are accepted, and the link is built from
+ * the path the site served.
+ *
  * The card's "Контакты" button links to the same path with a `#contact-info-anchor` fragment;
  * the query class stops at `#`, which still excludes it.
  */
 const CARD_ANCHOR_RE =
-  /<a\s+href="\/registration\/employer\/vacancy\/([\w-]+)\/detail-public\/(?:\?[^"#]*)?"[^>]*>([\s\S]*?)<\/a>/gi;
+  /<a\s+href="(\/registration\/(?:employer\/vacancy\/[\w-]+\/detail-public|vacancy\/[\w-]+)\/)(?:\?[^"#]*)?"[^>]*>([\s\S]*?)<\/a>/gi;
 
 /** Salary line inside a card, e.g. " 1 400 –\n      1 500 руб." */
 const SALARY_RE = /<span\s+class="salary">([\s\S]*?)<\/span>/i;
@@ -99,6 +105,9 @@ export class GszParserService {
         break;
       }
       for (const v of vacancies) byUrl.set(v.url, v);
+      // Past the last page the site answers 404, which the shared ladder reads as a failure and
+      // spends every rung on — so do not ask.
+      if (isLastGszPage(result.html, page)) break;
     }
 
     this.logger.log(`gsz.gov.by: ${byUrl.size} vacancies fetched`);
@@ -187,6 +196,10 @@ export class GszParserService {
 
 // ─── Pure parsing helpers ─────────────────────────────────────────────────────
 
+/** Whether the pager is there but links to no next page. No pager at all proves nothing. */
+export const isLastGszPage = (html: string, page: number): boolean =>
+  html.includes('class="pagination"') && !new RegExp(`[?&;]page=${page + 1}(?!\\d)`).test(html);
+
 /**
  * Parse one gsz.gov.by search results page into vacancies.
  * Cards are sliced between consecutive title anchors — salary/employer/address
@@ -195,7 +208,7 @@ export class GszParserService {
 export const parseGszSearchHtml = (html: string): JobVacancy[] => {
   // Empty-title anchors are kept as section boundaries but never emitted as vacancies.
   const anchors = [...html.matchAll(CARD_ANCHOR_RE)].map(m => ({
-    id: m[1],
+    path: m[1],
     title: stripTags(m[2]),
     index: m.index ?? 0,
     endIndex: (m.index ?? 0) + m[0].length,
@@ -204,14 +217,14 @@ export const parseGszSearchHtml = (html: string): JobVacancy[] => {
   const vacancies: JobVacancy[] = [];
   const seen = new Set<string>();
   for (const [i, anchor] of anchors.entries()) {
-    if (!anchor.title || seen.has(anchor.id)) continue;
-    seen.add(anchor.id);
+    if (!anchor.title || seen.has(anchor.path)) continue;
+    seen.add(anchor.path);
 
     const sectionEnd = i + 1 < anchors.length ? anchors[i + 1].index : html.length;
     const section = html.slice(anchor.endIndex, sectionEnd);
 
     vacancies.push({
-      url: `https://gsz.gov.by/registration/employer/vacancy/${anchor.id}/detail-public/`,
+      url: `https://gsz.gov.by${anchor.path}`,
       source: 'gsz',
       title: anchor.title,
       employer: matchText(section, EMPLOYER_RE),

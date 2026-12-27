@@ -7,6 +7,7 @@ import type { BamperFeedConfig } from '../../config/bamper.config';
 import { BamperNotifierService, type BamperNotifyResult } from './bamper-notifier.service';
 import { BamperParserService } from './bamper-parser.service';
 import {
+  FEED_START_DEADLINE_MS,
   INTER_FEED_DELAY_MS,
   MAX_CONSECUTIVE_FEED_FAILURES,
   RUN_TIMEOUT_MS,
@@ -90,15 +91,21 @@ export class BamperService {
     const failedFeeds: string[] = [];
     let lastFetchError: unknown;
     let consecutiveFailures = 0;
+    const startedAt = Date.now();
 
     for (const [i, feed] of feeds.entries()) {
-      // The failures share a cause, so fetching the rest only burns another ~3.5 min each.
+      // The failures share a cause, so fetching the rest only burns another 3-5 min each.
       // The skipped feeds are named as failed, so the summary still says they went unchecked.
       if (consecutiveFailures >= MAX_CONSECUTIVE_FEED_FAILURES) {
         failedFeeds.push(`${feed.car} · ${feed.label}`);
         this.logger.warn(
           `Feed ${feed.key}: skipped — ${consecutiveFailures} feeds failed in a row`,
         );
+        continue;
+      }
+      if (Date.now() - startedAt > FEED_START_DEADLINE_MS) {
+        failedFeeds.push(`${feed.car} · ${feed.label}`);
+        this.logger.warn(`Feed ${feed.key}: skipped — the run is out of time`);
         continue;
       }
       if (i > 0) await sleep(INTER_FEED_DELAY_MS);

@@ -6,10 +6,11 @@ export const MAX_HTML_SIZE_BYTES = 2 * 1024 * 1024;
 
 /**
  * Max wall-clock time for a full scrape cycle — watchdog resets isRunning if exceeded.
- * 10 min: the scrape itself takes ~1.5, and NOTIFY_BUDGET_MS lets a recovering source spend
- * another four sending what it found. Five minutes used to fire mid-send in exactly that case.
+ * 20 min, the per-module cap in `scripts/scrape.ts`: the scrape usually takes ~2, but a source
+ * that needs the whole fetch ladder on every page takes far longer, and NOTIFY_BUDGET_MS adds
+ * four. Five minutes used to fire mid-send.
  */
-export const RUN_TIMEOUT_MS = 10 * 60 * 1000;
+export const RUN_TIMEOUT_MS = 20 * 60 * 1000;
 
 /** Hard cap on gsz.gov.by result pages per run (the district fits in ~5 pages of 50). */
 export const MAX_GSZ_PAGES = 10;

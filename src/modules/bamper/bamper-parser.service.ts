@@ -134,7 +134,6 @@ export class BamperParserService implements OnModuleDestroy {
       label: partSlug,
       country: 'by',
       isUsable: body => usableListings(body, partSlug) !== null,
-      timeoutMs: PLAIN_TIMEOUT_MS,
       maxBytes: MAX_HTML_BYTES,
     });
     return html === null ? null : parseBamperSearchHtml(html, partSlug);

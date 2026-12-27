@@ -180,6 +180,22 @@ describe('BamperService', () => {
     expect(result.failedFeeds).toEqual(['c', 'd', 'e', 'f'].map(k => `VW Atlas · ${k}`));
   });
 
+  // The summary and snapshots are written last, so a run cut off mid-way loses all of them.
+  it('stops starting feeds when time runs out and still reports what it has', async () => {
+    const { service, fetched } = harness(['a', 'b', 'c'].map(feed), new Set());
+    const now = jest.spyOn(Date, 'now').mockReturnValue(0);
+    now
+      .mockReturnValueOnce(0)
+      .mockReturnValueOnce(0)
+      .mockReturnValue(13 * 60 * 1000);
+
+    const result = await service.run().finally(() => now.mockRestore());
+
+    expect(fetched).toEqual(['a']);
+    expect(result.feeds.map(f => f.feedKey)).toEqual(['a']);
+    expect(result.failedFeeds).toEqual(['VW Atlas · b', 'VW Atlas · c']);
+  });
+
   it('keeps going when failures are not consecutive', async () => {
     const feeds = ['a', 'b', 'c', 'd', 'e'].map(feed);
     const { service, fetched } = harness(feeds, new Set(['a', 'b', 'd']));
