@@ -54,7 +54,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/136078198",
     "title": "Volkswagen Atlas 2025",
     "priceUsd": 41800,
-    "priceByn": 125688,
+    "priceByn": 126554,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2025,
@@ -72,7 +72,7 @@
     "renewedAt": "2026-12-16T15:42:12+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0014/4417/5600.jpg",
     "firstSeenAt": "2026-07-19T09:06:29.189Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 130522734,
@@ -104,7 +104,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/136866842",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 36000,
-    "priceByn": 108248,
+    "priceByn": 108994,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -119,10 +119,10 @@
     "location": "Слуцк, Минская обл.",
     "sellerName": "Николай ",
     "publishedAt": "2026-08-01T19:08:51+0000",
-    "renewedAt": "2026-10-05T12:33:51+0000",
+    "renewedAt": "2026-12-31T00:43:14+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0014/6803/5818.jpg",
     "firstSeenAt": "2026-09-07T13:15:20.050Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 135305585,
@@ -203,7 +203,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/141879675",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 37500,
-    "priceByn": 112759,
+    "priceByn": 113535,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -221,14 +221,14 @@
     "renewedAt": "2026-12-08T07:17:58+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0016/0442/9893.jpg",
     "firstSeenAt": "2026-10-09T11:01:13.608Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 139304732,
     "url": "https://cars.av.by/volkswagen/atlas/139304732",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 36999,
-    "priceByn": 111252,
+    "priceByn": 112018,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -246,14 +246,14 @@
     "renewedAt": "2026-12-10T16:21:15+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0016/6277/5013.jpg",
     "firstSeenAt": "2026-10-11T10:25:31.168Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 138304055,
     "url": "https://cars.av.by/volkswagen/atlas/138304055",
     "title": "Volkswagen Atlas 2023",
-    "priceUsd": 39990,
-    "priceByn": 120590,
+    "priceUsd": 38990,
+    "priceByn": 118046,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2023,
@@ -268,10 +268,10 @@
     "location": "Минск",
     "sellerName": "ООО «ДискавериАвто»",
     "publishedAt": "2026-08-23T12:13:17+0000",
-    "renewedAt": "2026-12-24T17:30:10+0000",
+    "renewedAt": "2026-12-31T08:37:47+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0015/0260/0910.jpg",
     "firstSeenAt": "2026-10-18T08:28:00.557Z",
-    "lastSeenAt": "2026-12-26T10:49:56.179Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 141410621,
@@ -303,7 +303,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/142047790",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 37600,
-    "priceByn": 113059,
+    "priceByn": 113838,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -320,7 +320,7 @@
     "publishedAt": "2026-10-26T14:55:21+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0016/4797/2593.jpg",
     "firstSeenAt": "2026-11-02T09:38:40.379Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z",
+    "lastSeenAt": "2027-01-01T11:58:37.987Z",
     "renewedAt": "2026-12-24T18:59:21+0000"
   },
   {
@@ -395,30 +395,6 @@
     "photoUrl": "https://avcdn.av.by/advertmedium/0015/6033/3703.jpg",
     "firstSeenAt": "2026-11-04T11:44:19.604Z",
     "lastSeenAt": "2026-11-08T10:52:04.064Z"
-  },
-  {
-    "id": 143228319,
-    "url": "https://cars.av.by/volkswagen/atlas/143228319",
-    "title": "Volkswagen Atlas 2024",
-    "priceUsd": 31900,
-    "priceByn": 95920,
-    "brand": "Volkswagen",
-    "model": "Atlas",
-    "year": 2024,
-    "mileageKm": 76000,
-    "engineCapacity": "2,0",
-    "engineType": "бензин",
-    "transmission": "автомат",
-    "bodyType": "внедорожник 5 дв.",
-    "driveType": "подключаемый полный привод",
-    "color": "чёрный",
-    "vinPartial": "1V2LR2C**********",
-    "location": "Брест",
-    "sellerName": "Евгений",
-    "publishedAt": "2026-11-04T18:31:21+0000",
-    "photoUrl": "https://avcdn.av.by/advertmedium/0017/2461/0670.jpg",
-    "firstSeenAt": "2026-11-06T11:39:50.713Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
   },
   {
     "id": 142189883,
@@ -623,7 +599,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/142789073",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 34000,
-    "priceByn": 102235,
+    "priceByn": 102938,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -641,7 +617,7 @@
     "renewedAt": "2026-12-14T12:18:02+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/5861/0907.jpg",
     "firstSeenAt": "2026-11-16T12:12:21.909Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 142212998,
@@ -673,7 +649,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/143339047",
     "title": "Volkswagen Atlas 2023",
     "priceUsd": 36600,
-    "priceByn": 110367,
+    "priceByn": 110810,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2023,
@@ -688,10 +664,10 @@
     "location": "Солигорск, Минская обл.",
     "sellerName": "BUTIKAVTO сеть АВТОХАУСОВ",
     "publishedAt": "2026-11-09T08:50:23+0000",
-    "renewedAt": "2026-12-25T06:37:40+0000",
+    "renewedAt": "2026-12-31T08:10:28+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0016/6412/9588.jpg",
     "firstSeenAt": "2026-11-23T13:49:42.619Z",
-    "lastSeenAt": "2026-12-26T10:49:56.179Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 142556209,
@@ -722,7 +698,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/146362271",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 34250,
-    "priceByn": 102986,
+    "priceByn": 103695,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -739,7 +715,7 @@
     "publishedAt": "2026-11-27T06:04:11+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/2756/5386.jpg",
     "firstSeenAt": "2026-11-28T12:32:28.087Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 143667165,
@@ -764,30 +740,6 @@
     "renewedAt": "2026-12-28T05:40:50+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0016/7310/0989.jpg",
     "firstSeenAt": "2026-11-28T12:32:28.087Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
-  },
-  {
-    "id": 146486152,
-    "url": "https://cars.av.by/volkswagen/atlas/146486152",
-    "title": "Volkswagen Atlas 2024",
-    "priceUsd": 33000,
-    "priceByn": 99228,
-    "brand": "Volkswagen",
-    "model": "Atlas",
-    "year": 2024,
-    "mileageKm": 48000,
-    "engineCapacity": "2,0",
-    "engineType": "бензин",
-    "transmission": "автомат",
-    "bodyType": "внедорожник 5 дв.",
-    "driveType": "подключаемый полный привод",
-    "color": "белый",
-    "vinPartial": "1V2HR2C**********",
-    "location": "Минск",
-    "sellerName": "Алексей",
-    "publishedAt": "2026-11-30T15:44:06+0000",
-    "photoUrl": "https://avcdn.av.by/advertmedium/0017/3904/3097.jpg",
-    "firstSeenAt": "2026-12-03T10:25:45.599Z",
     "lastSeenAt": "2026-12-28T12:38:44.615Z"
   },
   {
@@ -845,7 +797,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/147136192",
     "title": "Volkswagen Atlas 2023",
     "priceUsd": 44200,
-    "priceByn": 132905,
+    "priceByn": 133820,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2023,
@@ -862,7 +814,7 @@
     "publishedAt": "2026-12-10T18:17:21+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/5460/6979.jpg",
     "firstSeenAt": "2026-12-10T19:08:23.376Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 142916624,
@@ -943,7 +895,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/146856879",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 37600,
-    "priceByn": 113383,
+    "priceByn": 113838,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -958,17 +910,17 @@
     "location": "Минск",
     "sellerName": "BUTIKAVTO сеть АВТОХАУСОВ",
     "publishedAt": "2026-12-05T11:27:05+0000",
-    "renewedAt": "2026-12-24T09:32:43+0000",
+    "renewedAt": "2026-12-30T09:46:47+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/4400/8039.jpg",
     "firstSeenAt": "2026-12-12T19:04:56.913Z",
-    "lastSeenAt": "2026-12-26T10:49:56.179Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 147302291,
     "url": "https://cars.av.by/volkswagen/atlas/147302291",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 31500,
-    "priceByn": 94717,
+    "priceByn": 95369,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -985,14 +937,14 @@
     "publishedAt": "2026-12-14T15:59:14+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/5964/2511.jpg",
     "firstSeenAt": "2026-12-14T20:12:43.184Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 135413644,
     "url": "https://cars.av.by/volkswagen/atlas/135413644",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 34999,
-    "priceByn": 105238,
+    "priceByn": 105963,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -1010,14 +962,14 @@
     "renewedAt": "2026-09-27T06:20:28+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/6709/8829.jpg",
     "firstSeenAt": "2026-12-14T20:12:43.184Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 127120491,
     "url": "https://cars.av.by/volkswagen/atlas/127120491",
     "title": "Volkswagen Atlas 2023",
     "priceUsd": 40800,
-    "priceByn": 122682,
+    "priceByn": 123526,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2023,
@@ -1034,13 +986,13 @@
     "publishedAt": "2026-12-16T16:34:37+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/6202/5185.jpg",
     "firstSeenAt": "2026-12-17T10:44:39.682Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 146825147,
     "url": "https://cars.av.by/volkswagen/atlas/146825147",
     "title": "Volkswagen Atlas 2024",
-    "priceUsd": 36847,
+    "priceUsd": 36699,
     "priceByn": 111111,
     "brand": "Volkswagen",
     "model": "Atlas",
@@ -1056,9 +1008,9 @@
     "location": "Брест",
     "sellerName": "Татьяна ",
     "publishedAt": "2026-12-04T15:12:14+0000",
-    "photoUrl": "https://avcdn.av.by/advertmedium/0017/4292/8979.jpg",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0017/4292/8884.jpg",
     "firstSeenAt": "2026-12-17T10:44:39.682Z",
-    "lastSeenAt": "2026-12-26T10:49:56.179Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 139624986,
@@ -1114,7 +1066,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/147630661",
     "title": "Volkswagen Atlas 2023",
     "priceUsd": 32500,
-    "priceByn": 97724,
+    "priceByn": 98397,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2023,
@@ -1131,7 +1083,7 @@
     "publishedAt": "2026-12-17T19:56:48+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/6374/0849.jpg",
     "firstSeenAt": "2026-12-19T09:48:03.502Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 136155705,
@@ -1186,7 +1138,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/145623000",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 36500,
-    "priceByn": 109752,
+    "priceByn": 110507,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -1203,7 +1155,7 @@
     "publishedAt": "2026-11-19T10:35:21+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/6482/6363.jpg",
     "firstSeenAt": "2026-12-23T11:05:56.761Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 147695165,
@@ -1235,7 +1187,7 @@
     "url": "https://cars.av.by/volkswagen/atlas/147979928",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 36000,
-    "priceByn": 108248,
+    "priceByn": 108994,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -1252,13 +1204,13 @@
     "publishedAt": "2026-12-26T05:43:42+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/7361/7716.jpg",
     "firstSeenAt": "2026-12-26T10:49:56.179Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 145828271,
     "url": "https://cars.av.by/volkswagen/atlas/145828271",
     "title": "Volkswagen Atlas 2023",
-    "priceUsd": 44232,
+    "priceUsd": 43929,
     "priceByn": 133000,
     "brand": "Volkswagen",
     "model": "Atlas",
@@ -1276,14 +1228,14 @@
     "publishedAt": "2026-11-20T08:24:09+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0016/9476/3646.jpg",
     "firstSeenAt": "2026-12-28T12:38:44.615Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
     "id": 147822282,
     "url": "https://cars.av.by/volkswagen/atlas/147822282",
     "title": "Volkswagen Atlas 2024",
     "priceUsd": 41444,
-    "priceByn": 124618,
+    "priceByn": 125476,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
@@ -1300,30 +1252,130 @@
     "publishedAt": "2026-12-27T10:47:51+0000",
     "photoUrl": "https://avcdn.av.by/advertmedium/0017/7382/8586.jpg",
     "firstSeenAt": "2026-12-28T12:38:44.615Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   },
   {
-    "id": 147998318,
-    "url": "https://cars.av.by/volkswagen/atlas/147998318",
+    "id": 139623892,
+    "url": "https://cars.av.by/volkswagen/atlas/139623892",
     "title": "Volkswagen Atlas 2024",
-    "priceUsd": 37600,
-    "priceByn": 113059,
+    "priceUsd": 47500,
+    "priceByn": 143811,
     "brand": "Volkswagen",
     "model": "Atlas",
     "year": 2024,
-    "mileageKm": 34817,
+    "mileageKm": 19000,
     "engineCapacity": "2,0",
     "engineType": "бензин",
     "transmission": "автомат",
     "bodyType": "внедорожник 5 дв.",
     "driveType": "подключаемый полный привод",
-    "color": "белый",
-    "vinPartial": "1V2GR2C**********",
-    "location": "Брест",
-    "sellerName": "BUTIKAVTO сеть АВТОХАУСОВ",
-    "publishedAt": "2026-12-27T11:34:11+0000",
-    "photoUrl": "https://avcdn.av.by/advertmedium/0017/7437/9046.jpg",
-    "firstSeenAt": "2026-12-28T12:38:44.615Z",
-    "lastSeenAt": "2026-12-28T12:38:44.615Z"
+    "color": "чёрный",
+    "vinPartial": "1V2FR2C**********",
+    "location": "Бобруйск, Могилевская обл.",
+    "sellerName": "Екатерина",
+    "publishedAt": "2026-09-20T04:51:29+0000",
+    "renewedAt": "2026-12-29T16:58:53+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0015/4129/5151.jpg",
+    "firstSeenAt": "2027-01-01T11:58:37.987Z",
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
+  },
+  {
+    "id": 147957471,
+    "url": "https://cars.av.by/volkswagen/atlas/147957471",
+    "title": "Volkswagen Atlas 2025",
+    "priceUsd": 34000,
+    "priceByn": 102938,
+    "brand": "Volkswagen",
+    "model": "Atlas",
+    "year": 2025,
+    "mileageKm": 7000,
+    "engineCapacity": "2,0",
+    "engineType": "бензин",
+    "transmission": "автомат",
+    "bodyType": "внедорожник 5 дв.",
+    "driveType": "передний привод",
+    "color": "серый",
+    "vinPartial": "1V2JR2C**********",
+    "location": "Минск",
+    "sellerName": "Autoshans",
+    "publishedAt": "2026-12-25T08:37:48+0000",
+    "renewedAt": "2026-12-31T11:06:53+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0017/7306/2716.jpg",
+    "firstSeenAt": "2027-01-01T11:58:37.987Z",
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
+  },
+  {
+    "id": 148086100,
+    "url": "https://cars.av.by/volkswagen/atlas/148086100",
+    "title": "Volkswagen Atlas 2025",
+    "priceUsd": 45000,
+    "priceByn": 136242,
+    "brand": "Volkswagen",
+    "model": "Atlas",
+    "year": 2025,
+    "mileageKm": 10000,
+    "engineCapacity": "2,0",
+    "engineType": "бензин",
+    "transmission": "автомат",
+    "bodyType": "внедорожник 5 дв.",
+    "driveType": "подключаемый полный привод",
+    "color": "чёрный",
+    "vinPartial": "1V2BR2C**********",
+    "location": "Жодино, Минская обл.",
+    "sellerName": "Александр",
+    "publishedAt": "2026-12-30T14:05:11+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0017/7708/2484.jpg",
+    "firstSeenAt": "2027-01-01T11:58:37.987Z",
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
+  },
+  {
+    "id": 145869271,
+    "url": "https://cars.av.by/volkswagen/atlas/145869271",
+    "title": "Volkswagen Atlas 2025",
+    "priceUsd": 34850,
+    "priceByn": 105512,
+    "brand": "Volkswagen",
+    "model": "Atlas",
+    "year": 2025,
+    "mileageKm": 28000,
+    "engineCapacity": "2,0",
+    "engineType": "бензин",
+    "transmission": "автомат",
+    "bodyType": "внедорожник 5 дв.",
+    "driveType": "передний привод",
+    "color": "чёрный",
+    "vinPartial": "1V2DR2C**********",
+    "location": "Ошмяны, Гродненская обл.",
+    "sellerName": "Ошмяны Авто",
+    "publishedAt": "2026-11-20T15:15:21+0000",
+    "renewedAt": "2026-12-30T12:16:53+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0016/9637/3230.jpg",
+    "firstSeenAt": "2027-01-01T11:58:37.987Z",
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
+  },
+  {
+    "id": 145869616,
+    "url": "https://cars.av.by/volkswagen/atlas/145869616",
+    "title": "Volkswagen Atlas 2025",
+    "priceUsd": 35899,
+    "priceByn": 108688,
+    "brand": "Volkswagen",
+    "model": "Atlas",
+    "year": 2025,
+    "mileageKm": 20005,
+    "engineCapacity": "2,0",
+    "engineType": "бензин",
+    "transmission": "автомат",
+    "bodyType": "внедорожник 5 дв.",
+    "driveType": "подключаемый полный привод",
+    "color": "чёрный",
+    "vinPartial": "1V2LR2C**********",
+    "location": "Ошмяны, Гродненская обл.",
+    "sellerName": "Ошмяны Авто",
+    "publishedAt": "2026-11-20T17:50:49+0000",
+    "renewedAt": "2026-12-30T12:16:09+0000",
+    "photoUrl": "https://avcdn.av.by/advertmedium/0016/9683/5033.jpg",
+    "firstSeenAt": "2027-01-01T11:58:37.987Z",
+    "lastSeenAt": "2027-01-01T11:58:37.987Z"
   }
 ]

@@ -13,7 +13,7 @@
   {
     "module": "kufar",
     "trackedSince": "2026-09-05T11:04:21.332Z",
-    "lastChangeAt": "2026-12-31T11:40:51.341Z"
+    "lastChangeAt": "2027-01-01T11:56:50.895Z"
   },
   {
     "module": "kufar-rent-flat",
@@ -35,7 +35,7 @@
   {
     "module": "av-by",
     "trackedSince": "2026-09-05T11:07:56.508Z",
-    "lastChangeAt": "2026-12-28T12:38:22.759Z"
+    "lastChangeAt": "2027-01-01T11:58:06.773Z"
   },
   {
     "module": "bamper",
@@ -62,7 +62,7 @@
   {
     "module": "mosty-jobs",
     "trackedSince": "2026-09-05T11:11:38.821Z",
-    "lastChangeAt": "2026-12-31T12:03:11.615Z"
+    "lastChangeAt": "2027-01-01T12:17:33.522Z"
   },
   {
     "module": "idriver",
@@ -79,6 +79,6 @@
   {
     "module": "flats-sale",
     "trackedSince": "2026-12-27T14:25:25.977Z",
-    "lastChangeAt": "2026-12-31T11:58:56.373Z"
+    "lastChangeAt": "2027-01-01T12:13:21.773Z"
   }
 ]
