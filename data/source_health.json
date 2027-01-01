@@ -39,35 +39,35 @@
     "source": "pogorany",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T11:54:41.286Z"
+    "lastNonEmptyAt": "2027-01-01T12:08:41.529Z"
   },
   {
     "source": "ghb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T12:00:03.873Z"
+    "lastNonEmptyAt": "2027-01-01T12:13:54.918Z"
   },
   {
     "source": "mosty:gsz",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T12:03:11.061Z"
+    "lastNonEmptyAt": "2027-01-01T12:17:33.519Z"
   },
   {
     "source": "mosty:rabota",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T12:03:11.062Z"
+    "lastNonEmptyAt": "2027-01-01T12:17:33.520Z"
   },
   {
     "source": "mosty:joblab",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T12:03:11.063Z"
+    "lastNonEmptyAt": "2027-01-01T12:17:33.520Z"
   },
   {
     "source": "mosty:evroopt",
-    "zeroRuns": 17,
+    "zeroRuns": 18,
     "alertedAt": 17,
     "lastNonEmptyAt": "2026-12-13T18:44:43.085Z"
   },
@@ -75,7 +75,7 @@
     "source": "mosty:crb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T12:03:11.614Z"
+    "lastNonEmptyAt": "2027-01-01T12:17:33.521Z"
   },
   {
     "source": "mosty:fair",
@@ -104,7 +104,7 @@
     "source": "razborf",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T11:54:35.759Z"
+    "lastNonEmptyAt": "2027-01-01T12:08:33.807Z"
   },
   {
     "source": "bamper:atlas-panoramic-roof-glass",

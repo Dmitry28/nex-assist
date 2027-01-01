@@ -9,9 +9,9 @@
     "rooms": 4,
     "images": [],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z",
-    "priceByn": 450772,
-    "pricePerM2Byn": 3109
+    "lastSeenAt": "2027-01-01T12:11:32.090Z",
+    "priceByn": 452626,
+    "pricePerM2Byn": 3122
   },
   {
     "uid": "prometr:38539",
@@ -23,9 +23,9 @@
     "rooms": 4,
     "images": [],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z",
-    "priceByn": 541228,
-    "pricePerM2Byn": 2913
+    "lastSeenAt": "2027-01-01T12:11:32.090Z",
+    "priceByn": 543454,
+    "pricePerM2Byn": 2925
   },
   {
     "uid": "kufar:1067560511",
@@ -51,7 +51,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/56f44f2f-c48b-4895-b027-dbcbc5dffe49.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1027795543",
@@ -69,7 +69,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/bfaa73dd-ff10-4226-af33-96dcdf795c0e.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1009941055",
@@ -179,7 +179,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/edf79131-be99-4cd7-bb3b-3bfb2f68f338.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1024113988",
@@ -253,7 +253,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/0459d881-cd64-4898-a16d-0e504674756a.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1068925765",
@@ -266,36 +266,36 @@
     "plotArea": 2.94,
     "address": "17 Сентября ул, 59к2, Гродно, Гродненская область",
     "images": [
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/ade04350-5462-4204-b302-90dd2fbe0fea.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fa07e184-67c3-40d5-a065-8e17755d7a69.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/c001022b-e42e-4001-a24b-d60b2bfc19bf.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/12a229cd-8068-45f7-86fa-8c35b8226f76.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/5932ab2b-1b67-4f5e-9bb6-b4ea80083747.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/41446b73-5e74-437a-ac59-941ace558801.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/40d5af5d-4fc2-4313-956e-dc3b01fa9589.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/dc1bd7b3-53a6-4c82-aa02-871d200e7304.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cf1721ac-667b-4c8f-aa00-88d7f92d64c8.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/5b0a39b2-d92a-49e9-b09f-0e05b708df10.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/241b4828-9966-47c4-ad19-0a15259c34cd.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/44f94752-0948-4c90-8669-6a133cc794d3.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/d62ae0d9-ba25-49dd-aee4-58ea7a21e1da.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cf2e7d60-500d-4a9d-bcaf-99b490ca2320.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6db0ad01-c5a6-472f-9ffe-c82e4fdd49cb.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b4c100db-c6b3-4a34-9383-f6a304fad734.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/4cbb383a-2a43-438f-82fe-a3b20c89126c.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1da1e2a5-8f3e-4870-83f3-d76630b8739d.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/76bfcb9e-aa1e-4e76-afc2-2383ee50f26d.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/c2c8a663-4b77-462f-a89f-6030f342395d.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/105e9d15-00df-404d-b11e-38fc14294c82.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6e6304d8-fbb4-4384-b0b4-933d005e4b65.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/10817eae-e54d-4a07-8a6a-db6342017404.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/2f78fcde-15af-40d2-bbe0-88b00d9a54cc.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/54af65fa-18e7-4a85-8c19-f41bb04e2669.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/68b4a845-01d4-4f51-a7c0-ee19443799e4.jpg",
-      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cfcfaa0a-cce1-4c23-bafc-07b2064f53b5.jpg"
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/bd4f5757-3bc3-4cc3-b4a3-543d803caa03.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/9763e8de-9277-48c8-8243-30f1b4133f88.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/feda7b62-f564-4207-9860-f78fc3c0a085.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/233dce46-eea8-475f-b6ee-565f24758cc1.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/832fbeb8-3f9f-44cd-89d2-046dab2e9305.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/7157ea2b-6639-4373-af1a-729e7119d7a3.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/6aae1746-42ee-40fc-b155-387f5e858b33.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/73ff9ff6-f2d1-4f6e-8beb-85dfa89d2bce.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/92d923f8-5982-42ef-8121-1eaa6afbce79.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b4083589-6005-4ab5-a3bd-adcc68298255.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/881a76e9-b017-4e21-a836-f13a58f8f3cf.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/a7235164-860f-4c66-bb1e-9b832a29f295.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b4861e7f-7f9b-4905-9822-d9dc8a59aa38.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/dcbd724d-6bd0-4260-a00c-08bebed89b10.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/3e68cf80-5b7f-4725-b99e-814e726075e1.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/5a01d96f-f38d-4eaa-abe8-c7e254673c70.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/3b23e0cc-cccf-4c8b-8b36-2cc4f209d70b.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/01133b42-5b49-4cc3-83e6-2c869bb95bb6.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/e4810e92-1399-45de-8a04-4fdf0a36f4d7.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/8ce5730b-65da-4fa1-8aea-d05a096c0d35.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/107283bf-d4ce-4a09-9c97-75eefd1f696e.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1ccc9d08-610b-476f-b642-5783caf26540.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/795bf3eb-ccea-46f5-ba5a-d940ad28a276.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/5e4baef0-4380-44a3-b0a2-ab797a9405ec.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cefe5745-e209-440a-81d2-77a121cf9221.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/17eeee95-490a-4fe3-837e-2443146f1895.jpg",
+      "https://rms.kufar.by/v1/list_thumbs_2x/adim1/96a4007e-ff14-4353-a1f4-c5c1b4d1a598.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1045707638",
@@ -321,7 +321,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/a17cea66-3a57-4f3a-86c0-6888da26f7da.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4172587",
@@ -357,7 +357,7 @@
       "https://cdn.realt.by/img/55/e76f4e80-7864-11f1-b471-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4131531",
@@ -438,7 +438,7 @@
       "https://cdn.realt.by/img/55/9693f2dc-3709-11f1-b7b8-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4092569",
@@ -486,7 +486,7 @@
       "https://cdn.realt.by/img/55/912772c0-34ce-11f1-a302-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4081184",
@@ -500,36 +500,36 @@
     "address": "Гродно 17 Сентября ул. 59 2",
     "description": "Такого вы большо не купите. Уникальный Таунхаус\nПлощадь дома - 207.7 м2.  Площадь кухни 55.7 м 2. Жилая площадь 90 м2. Дом 2023 года постройки для круглогодичного проживания.  Три уровня, два этажа, 3комнаты, 2 санузла. Высота потолка 3.72м. и свой винный погреб. Участок 3.5 сотки.\nДля того, чтобы ощутить всю атмосферу этого дома нужно обязательно побывать в нем.\nУчасток полностью огорожен и благоустроен, выполнена современная дренажная система.\nВсе коммуникации центральные: водо-, электро- и газоснабжение, проведено оптоволокно, устроена система вентиляции. Отопление – автономный газовый котел. Выполнена черновая отделка, установлены современные деревянные стеклопакеты, залита стяжка пола. Все работы выполнялись по проекту с оформлением соответствующей разрешительной документацией. Помещения полностью готовы к чистовой отделке.\nОтличная локация для жизни и бизнеса! Рядом находятся крупные магазины и торговые центры: гипермаркет Евроопт, БЦ Августовский, кофейни и рестораны, Зоопарк, городской парк им. Жилибера, Свято-Покровский кафедральный собор, Лютеранская кирха. Также рядом есть школа и детский сад. Отличная пешеходная и транспортная доступность: остановки общественного транспорта, авто- и ж/д вокзал.\nВозможен перевод под коммерческое использование.",
     "images": [
-      "https://static.realt.by/thumb/c/430x374/7626705937b4bdddb1b997d4550476d3/kp/d/04243cpszdkp/0025c9ce47.jpeg",
-      "https://static.realt.by/thumb/c/430x374/2a3876e3b17826c2ee97131c6405470f/kp/d/04243cpszdkp/1621ef9cea.jpeg",
-      "https://static.realt.by/thumb/c/430x374/82a1920d956872c3f18bebcd93c4937c/kp/d/04243cpszdkp/e72d1bc536.jpeg",
-      "https://static.realt.by/thumb/c/430x374/6ca7cc13a4cc80e306f4c35c01c1ed3c/kp/d/04243cpszdkp/d133781bda.jpeg",
-      "https://static.realt.by/thumb/c/430x374/f0bc1757660c52b89c8808285cb611e2/kp/d/04243cpszdkp/56642f450d.jpeg",
-      "https://static.realt.by/thumb/c/430x374/de27107ba511740a212de979b1e394f5/kp/d/04243cpszdkp/0d1b0324d4.jpeg",
-      "https://static.realt.by/thumb/c/430x374/61c5f49df7a88996ef9c6d898f70c9d3/kp/d/04243cpszdkp/9e1e402e68.jpeg",
-      "https://static.realt.by/thumb/c/430x374/ec5d664f6f28d1fed81c78a5be739ac1/kp/d/04243cpszdkp/9b245da025.jpeg",
-      "https://static.realt.by/thumb/c/430x374/096f865eae1e35db9b667d24c5c5c624/kp/d/04243cpszdkp/61452e49d6.jpeg",
-      "https://static.realt.by/thumb/c/430x374/2faa82816c3fa8332aa31b6006081a40/kp/d/04243cpszdkp/2cbb937d92.jpeg",
-      "https://static.realt.by/thumb/c/430x374/e2e7bc8b51ea7553f45304ebd66b8f9b/kp/d/04243cpszdkp/4fc3db9be9.jpeg",
-      "https://static.realt.by/thumb/c/430x374/4ca5cec468261387a4b19687b4247905/kp/d/04243cpszdkp/5a95f4cb40.jpeg",
-      "https://static.realt.by/thumb/c/430x374/82d071f479329a009310975055452557/kp/d/04243cpszdkp/3ab22a7b9a.jpeg",
-      "https://static.realt.by/thumb/c/430x374/6e7cc445a62744ab6a92ce7f6560f8b2/kp/d/04243cpszdkp/b90da493ac.jpeg",
-      "https://static.realt.by/thumb/c/430x374/ce3dfdc0a7a9db20fa18c1f4f6240d15/kp/d/04243cpszdkp/415cb880e3.jpeg",
-      "https://static.realt.by/thumb/c/430x374/b5003ab92161e2d64c2988c675fafefd/kp/d/04243cpszdkp/a9e290477b.jpeg",
-      "https://static.realt.by/thumb/c/430x374/930c26f3a8d4c868fb951e4c19a8202e/kp/d/04243cpszdkp/033925854e.jpeg",
-      "https://static.realt.by/thumb/c/430x374/c310dfd85432417250d494be068b1b81/kp/d/04243cpszdkp/f9d3dc423f.jpeg",
-      "https://static.realt.by/thumb/c/430x374/d874d2e413e4e2ad7d4b59b0aa179c93/kp/d/04243cpszdkp/18ef615ae3.jpeg",
-      "https://static.realt.by/thumb/c/430x374/f173c62e8b4294abdef45d74d5ebba74/kp/d/04243cpszdkp/885ae1fb24.jpeg",
-      "https://static.realt.by/thumb/c/430x374/84e10163cba368c08e2d5ce4808fc36f/kp/d/04243cpszdkp/5d580c67a5.jpeg",
-      "https://static.realt.by/thumb/c/430x374/f309da38a8ea5500150674874a748622/kp/d/04243cpszdkp/eda25e9cd1.jpeg",
-      "https://static.realt.by/thumb/c/430x374/5135fe498db62bbabf5267dc1da57042/kp/d/04243cpszdkp/fac90a919d.jpeg",
-      "https://static.realt.by/thumb/c/430x374/f89a788bb66a58c2754e0b8636d7e2f8/kp/d/04243cpszdkp/36e7a4aad2.jpeg",
-      "https://static.realt.by/thumb/c/430x374/4ea4f298af5ea3d625a95fa2a751907e/kp/d/04243cpszdkp/ee318e7f73.jpeg",
-      "https://static.realt.by/thumb/c/430x374/3c56c9d5f100331dd53602e5e5d25ac7/kp/d/04243cpszdkp/3f6bdb2fdb.jpeg",
-      "https://static.realt.by/thumb/c/430x374/a4cdbf3923fb1de19050f2e518d77e07/kp/d/04243cpszdkp/b067781560.jpeg"
+      "https://static.realt.by/thumb/c/430x374/47bee4b6d275cfaa1cb31f50dac62135/kp/d/04243cpszdkp/931234f3ef.jpeg",
+      "https://static.realt.by/thumb/c/430x374/da5c04d065fb1fcc0134373b454dccf4/kp/d/04243cpszdkp/919fd383d5.jpeg",
+      "https://static.realt.by/thumb/c/430x374/29feee792ee7cb460e4c7b5ee4f8ae56/kp/d/04243cpszdkp/0ef80da9ee.jpeg",
+      "https://static.realt.by/thumb/c/430x374/f6e3b06300eae4f886ca4ee5552c34b3/kp/d/04243cpszdkp/8a4a9b343f.jpeg",
+      "https://static.realt.by/thumb/c/430x374/bf2e135f2e6f872db30ecafa22f6749d/kp/d/04243cpszdkp/33c95869b8.jpeg",
+      "https://static.realt.by/thumb/c/430x374/20460fd5505375f84b59a45b0e320fb1/kp/d/04243cpszdkp/3173bf2ede.jpeg",
+      "https://static.realt.by/thumb/c/430x374/3c468f2f2049ae38a283b5b0148438a5/kp/d/04243cpszdkp/00b925870b.jpeg",
+      "https://static.realt.by/thumb/c/430x374/c540d6343f12595bdb64deefa784c0b6/kp/d/04243cpszdkp/bb4b11b3cb.jpeg",
+      "https://static.realt.by/thumb/c/430x374/7e88d155d7da3a41f72d971f8b8b6fa4/kp/d/04243cpszdkp/3e81cb8da1.jpeg",
+      "https://static.realt.by/thumb/c/430x374/8b9c71613a3827009202c4a9c9d670a9/kp/d/04243cpszdkp/5561f5880b.jpeg",
+      "https://static.realt.by/thumb/c/430x374/99b4253b8a8b8057fa756a6276802d00/kp/d/04243cpszdkp/5b95c55476.jpeg",
+      "https://static.realt.by/thumb/c/430x374/ac8802fcbb248d88ab804c8270b0b1c9/kp/d/04243cpszdkp/e428111306.jpeg",
+      "https://static.realt.by/thumb/c/430x374/ff666e2b5d35b18672beb92a895abd30/kp/d/04243cpszdkp/de8aa99354.jpeg",
+      "https://static.realt.by/thumb/c/430x374/e3339923e8a19e8b37c2d4fdb5d3dde8/kp/d/04243cpszdkp/8576627790.jpeg",
+      "https://static.realt.by/thumb/c/430x374/ef5739597183272ea8e4d631561a96c2/kp/d/04243cpszdkp/4020d58135.jpeg",
+      "https://static.realt.by/thumb/c/430x374/4baba8dd28cbec9fa1679bd2726dd97e/kp/d/04243cpszdkp/ddbc9c7caf.jpeg",
+      "https://static.realt.by/thumb/c/430x374/d2254da95b27832d32456503953b1565/kp/d/04243cpszdkp/8d8ba009b1.jpeg",
+      "https://static.realt.by/thumb/c/430x374/25f45c9d9b8fb5dfa473a1c659522465/kp/d/04243cpszdkp/8a5968b92f.jpeg",
+      "https://static.realt.by/thumb/c/430x374/71af51fa1b86f439ca7c191ad1785e75/kp/d/04243cpszdkp/254c292633.jpeg",
+      "https://static.realt.by/thumb/c/430x374/a407d48c0d5627cbd4645ee2af73734f/kp/d/04243cpszdkp/8858dbd510.jpeg",
+      "https://static.realt.by/thumb/c/430x374/2d63e7fe3ec7f860830c7a2d1652b3c1/kp/d/04243cpszdkp/9403705b8a.jpeg",
+      "https://static.realt.by/thumb/c/430x374/c951fe46a8ef117ad4e4510312606999/kp/d/04243cpszdkp/81d064c28b.jpeg",
+      "https://static.realt.by/thumb/c/430x374/0fe9fc2f7bc248be0c7379aba351b7c0/kp/d/04243cpszdkp/42448be734.jpeg",
+      "https://static.realt.by/thumb/c/430x374/5b5f982a042608d2e658bee43454b776/kp/d/04243cpszdkp/a7f17de16b.jpeg",
+      "https://static.realt.by/thumb/c/430x374/dc6ea3c55d53819cbe83627a9ace0d98/kp/d/04243cpszdkp/458057f0a8.jpeg",
+      "https://static.realt.by/thumb/c/430x374/ea629b593af04a061a944351253edb44/kp/d/04243cpszdkp/b1241ea071.jpeg",
+      "https://static.realt.by/thumb/c/430x374/4e9ad8d1a90e6ce81ef5e306f1f55a2d/kp/d/04243cpszdkp/9a5437c2a1.jpeg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4059196",
@@ -562,7 +562,7 @@
       "https://cdn.realt.by/img/55/3c628636-6f4c-11f1-b977-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4050755",
@@ -584,7 +584,7 @@
       "https://cdn.realt.by/img/55/7b4f499e-13ce-11f1-9449-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4050744",
@@ -608,7 +608,7 @@
       "https://cdn.realt.by/img/55/9f29c070-13cd-11f1-9dc5-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4046453",
@@ -638,7 +638,7 @@
       "https://cdn.realt.by/img/55/46a087e2-6f4c-11f1-aae9-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3895227",
@@ -791,7 +791,7 @@
       "https://cdn.realt.by/img/55/8dfe34d2-9e9f-11f0-af8f-0242ac120002"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3753228",
@@ -820,7 +820,7 @@
       "https://cdn.realt.by/img/55/a36d4d1a-5a76-11f1-b662-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3590476",
@@ -862,7 +862,7 @@
       "https://cdn.realt.by/img/55/44526d7c-cdcf-11ef-b920-2236ceb6d16d"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3586000",
@@ -903,7 +903,7 @@
       "https://cdn.realt.by/img/55/26e2fad6-c933-11ef-a45e-2236ceb6d16d"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3503522",
@@ -941,7 +941,7 @@
       "https://cdn.realt.by/img/55/cbd1b236-67a2-11f0-918a-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1078845283",
@@ -1004,7 +1004,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cd3d275f-bd5e-423f-8c87-62e998154faf.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1064330654",
@@ -1031,7 +1031,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/cf7db18b-0da5-4b7f-b63b-e9a238ddc82c.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1068287609",
@@ -1103,7 +1103,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/5a9c6289-efb2-455c-a13b-d1245281101a.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1073812795",
@@ -1165,7 +1165,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/be7db705-e122-4d00-9d34-ab35161390b2.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1064066798",
@@ -1205,7 +1205,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b27bbff9-4438-48bb-8ff2-deb8d1cc0cf6.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1064271586",
@@ -1252,7 +1252,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/1c550eb7-9454-43cb-9393-76da4d935f11.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1064734622",
@@ -1296,7 +1296,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/21722f2c-c4d7-49e6-b63e-5df84014cd34.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1011242756",
@@ -1332,7 +1332,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/56416d28-d52c-407f-a315-40bb7c590f91.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1054947753",
@@ -1355,7 +1355,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/9bfce2d2-487a-4e7f-bfc2-d7fbd4b0196d.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1054951661",
@@ -1378,7 +1378,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/b12e5ec2-a773-40ba-907d-77793bd039ca.jpg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4170356",
@@ -1482,7 +1482,7 @@
       "https://cdn.realt.by/img/55/38e596dc-634a-11f1-803e-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4143683",
@@ -1515,7 +1515,7 @@
       "https://cdn.realt.by/img/55/6317ad42-5ffc-11f1-bd08-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4137867",
@@ -1541,7 +1541,7 @@
       "https://cdn.realt.by/img/55/06e45f86-5a69-11f1-9814-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4132877",
@@ -1569,7 +1569,7 @@
       "https://cdn.realt.by/img/55/4526794c-568f-11f1-a299-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4116205",
@@ -1595,7 +1595,7 @@
       "https://cdn.realt.by/img/55/0896e25e-4925-11f1-8b52-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4090649",
@@ -1636,7 +1636,7 @@
       "https://cdn.realt.by/img/55/1de1ac66-3345-11f1-8f83-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4072799",
@@ -1656,7 +1656,7 @@
       "https://cdn.realt.by/img/55/1bfb7e1c-274d-11f1-8418-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4044540",
@@ -1704,7 +1704,7 @@
       "https://cdn.realt.by/img/55/bd790a52-dffe-11f0-add6-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3949158",
@@ -1735,7 +1735,7 @@
       "https://cdn.realt.by/img/55/8a7095d0-c537-11f0-9a4e-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3916759",
@@ -1780,7 +1780,7 @@
       "https://cdn.realt.by/img/55/e0b95ac0-948c-11f0-acc2-0242ac120002"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3679550",
@@ -1817,7 +1817,7 @@
       "https://cdn.realt.by/img/55/170039b0-06f7-11f0-8529-0242ac120003"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:2541496",
@@ -1858,7 +1858,7 @@
       "https://static.realt.by/thumb/c/430x374/8e7c016729400d5e12cdca20e2e70572/w1/t/023313r2ktw1/a9950e810d.jpeg"
     ],
     "firstSeenAt": "2026-08-04T15:50:52.686Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:3799469",
@@ -1900,9 +1900,9 @@
     "rooms": 4,
     "images": [],
     "firstSeenAt": "2026-09-10T12:11:33.261Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z",
-    "priceByn": 540862,
-    "pricePerM2Byn": 2916
+    "lastSeenAt": "2027-01-01T12:11:32.090Z",
+    "priceByn": 543086,
+    "pricePerM2Byn": 2928
   },
   {
     "uid": "kufar:1084968186",
@@ -1984,7 +1984,7 @@
       "https://cdn.realt.by/img/55/896b9dfc-b031-11f1-ba6f-2a7ee146d251"
     ],
     "firstSeenAt": "2026-09-14T13:40:11.826Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4233953",
@@ -2025,7 +2025,7 @@
       "https://cdn.realt.by/img/55/485be3d0-b0fe-11f1-b2f6-2a7ee146d251"
     ],
     "firstSeenAt": "2026-09-15T12:35:05.922Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4234788",
@@ -2091,7 +2091,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fa65b205-efab-4b85-95be-42fb4bb8e443.jpg"
     ],
     "firstSeenAt": "2026-09-19T11:53:48.855Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1085978585",
@@ -2125,7 +2125,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/af36a681-3015-4b67-a93a-9ad7b7107367.jpg"
     ],
     "firstSeenAt": "2026-09-21T13:39:40.406Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4241179",
@@ -2321,7 +2321,7 @@
       "https://cdn.realt.by/img/55/fba9aeb4-c3e0-11f1-89b3-9e558fec14fd"
     ],
     "firstSeenAt": "2026-10-11T10:29:36.039Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4260134",
@@ -2366,7 +2366,7 @@
       "https://cdn.realt.by/img/55/1f770958-cb8f-11f1-bfd4-a2773bac97bd"
     ],
     "firstSeenAt": "2026-10-19T09:29:22.958Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1091342518",
@@ -2439,7 +2439,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/fc698bde-e669-4bd8-9293-25f66fe07876.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1091327916",
@@ -2466,7 +2466,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/d6c59820-f548-427d-bc7a-2e406bb9dfd6.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1091305889",
@@ -2493,7 +2493,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/69e0c270-8d98-47fc-acb1-89bfaa613b39.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1020199072",
@@ -2525,7 +2525,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/0e0dae13-a6fb-4edc-a202-c27a148e25e8.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1091342519",
@@ -2606,7 +2606,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/79b157bb-7f89-4615-a7b5-bab4823cacc4.jpg"
     ],
     "firstSeenAt": "2026-11-02T09:53:36.924Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "realt:4273904",
@@ -2642,7 +2642,7 @@
       "https://cdn.realt.by/img/55/95f1c890-dd35-11f1-92f0-1a934ea09ddb"
     ],
     "firstSeenAt": "2026-11-11T11:42:54.785Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1097278597",
@@ -2669,7 +2669,7 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/02b8282c-92a3-4a3e-a577-167bf5f97c68.jpg"
     ],
     "firstSeenAt": "2026-11-26T13:42:16.975Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   },
   {
     "uid": "kufar:1098759299",
@@ -2685,6 +2685,6 @@
       "https://rms.kufar.by/v1/list_thumbs_2x/adim1/4a66624c-dd6e-421f-b8ef-98a17c074a53.jpg"
     ],
     "firstSeenAt": "2026-12-04T05:05:46.613Z",
-    "lastSeenAt": "2026-12-31T11:57:18.929Z"
+    "lastSeenAt": "2027-01-01T12:11:32.090Z"
   }
 ]
