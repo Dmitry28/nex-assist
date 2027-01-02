@@ -15,19 +15,19 @@
     "source": "bamper:atlas-front-bumper",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T11:44:26.750Z"
+    "lastNonEmptyAt": "2027-01-02T10:58:53.890Z"
   },
   {
     "source": "bamper:atlas-hood",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-30T11:28:08.291Z"
+    "lastNonEmptyAt": "2027-01-02T10:59:33.861Z"
   },
   {
     "source": "bamper:atlas-headlight-left",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-30T11:28:23.155Z"
+    "lastNonEmptyAt": "2027-01-02T10:59:46.353Z"
   },
   {
     "source": "bamper:atlas-radiator-support",
@@ -39,35 +39,35 @@
     "source": "pogorany",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:08:41.529Z"
+    "lastNonEmptyAt": "2027-01-02T11:10:26.085Z"
   },
   {
     "source": "ghb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:13:54.918Z"
+    "lastNonEmptyAt": "2027-01-02T11:15:27.276Z"
   },
   {
     "source": "mosty:gsz",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:17:33.519Z"
+    "lastNonEmptyAt": "2027-01-02T11:17:24.168Z"
   },
   {
     "source": "mosty:rabota",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:17:33.520Z"
+    "lastNonEmptyAt": "2027-01-02T11:17:24.168Z"
   },
   {
     "source": "mosty:joblab",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:17:33.520Z"
+    "lastNonEmptyAt": "2027-01-02T11:17:24.169Z"
   },
   {
     "source": "mosty:evroopt",
-    "zeroRuns": 18,
+    "zeroRuns": 19,
     "alertedAt": 17,
     "lastNonEmptyAt": "2026-12-13T18:44:43.085Z"
   },
@@ -75,7 +75,7 @@
     "source": "mosty:crb",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:17:33.521Z"
+    "lastNonEmptyAt": "2027-01-02T11:17:24.170Z"
   },
   {
     "source": "mosty:fair",
@@ -98,13 +98,13 @@
     "source": "bamper:rear-left-door-molding",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2026-12-31T11:43:49.930Z"
+    "lastNonEmptyAt": "2027-01-02T10:58:19.337Z"
   },
   {
     "source": "razborf",
     "zeroRuns": 0,
     "alertedAt": 0,
-    "lastNonEmptyAt": "2027-01-01T12:08:33.807Z"
+    "lastNonEmptyAt": "2027-01-02T11:10:19.122Z"
   },
   {
     "source": "bamper:atlas-panoramic-roof-glass",
